@@ -46,3 +46,31 @@
   }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
 })();
+
+/* Video hanya diunduh dan diputar saat terlihat di layar */
+(function () {
+  document.querySelectorAll('video[data-autoplay]').forEach(function (v) {
+    if (!('IntersectionObserver' in window)) { v.play(); return; }
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { var p = v.play(); if (p) p.catch(function () {}); }
+        else v.pause();
+      });
+    }, { rootMargin: '200px 0px' }).observe(v);
+  });
+})();
+
+/* GA4: catat tombol WhatsApp mana yang diklik (nama event beda dari whatsapp_click agar konversi tidak dobel) */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+    if (!a || typeof window.gtag !== 'function') return;
+    var area = a.closest('.mobile-menu, .nav, section[id], .prod-card, section, footer');
+    var card = a.closest('.prod-card');
+    var title = card && card.querySelector('h3');
+    window.gtag('event', 'wa_klik_tombol', {
+      halaman: location.pathname,
+      posisi: title ? title.textContent.trim() : area ? (area.id || area.classList[0] || area.tagName.toLowerCase()) : 'lainnya'
+    });
+  });
+})();
