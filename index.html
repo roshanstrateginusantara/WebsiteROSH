@@ -137,6 +137,17 @@
 .vm-card li+li{margin-top:6px;}
 .about-pt{margin-top:24px;text-align:center;font-size:14px;color:rgba(255,255,255,.65);}
 @media(max-width:860px){.about-vm{grid-template-columns:1fr;margin-top:40px;}}
+.card-brands{display:flex;align-items:center;gap:14px;margin:10px 0 2px;flex-wrap:wrap;}
+.card-brands img{height:44px;width:auto;max-width:130px;object-fit:contain;}
+.halal-pill{display:inline-block;background:#dcfce7;color:#166534;font-weight:600;font-size:11.5px;padding:4px 10px;border-radius:7px;}
+.brand-tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;}
+.brand-tile{width:150px;aspect-ratio:1;background:#fff;border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;}
+.brand-tile img{max-width:100%;max-height:96px;width:auto;object-fit:contain;}
+.brand-tile b{font-family:var(--f-display);font-size:20px;color:var(--navy);}
+@media(max-width:700px){.brand-tiles{gap:8px;}.brand-tile{width:calc((100% - 16px)/3);padding:8px;border-radius:12px;}.brand-tile .halal-pill{font-size:9.5px;padding:3px 5px;}.brand-tile b{font-size:15px;}}
+.hero-actions .btn-wa{font-size:19px;padding:20px 40px;}
+.hero-actions .btn-wa svg{width:26px;height:26px;}
+@media(max-width:560px){.hero-actions .btn-wa{width:100%;}}
 </style>
 </head>
 <body>
@@ -153,8 +164,8 @@
     <nav>
       <ul class="nav-links">
         <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#tentang">Tentang</a></li>
         <li><a href="#produk">Produk</a></li>
+        <li><a href="#tentang">Tentang</a></li>
         <li><a href="#industri">Industri</a></li>
         <li><a href="#pengiriman">Pengiriman</a></li>
         <li><a href="#faq">FAQ</a></li>
@@ -176,8 +187,8 @@
 <aside class="mobile-menu" aria-label="Menu navigasi">
   <button class="mm-close" aria-label="Tutup menu">&times;</button>
   <a href="#beranda">Beranda</a>
-  <a href="#tentang">Tentang</a>
   <a href="#produk">Produk</a>
+  <a href="#tentang">Tentang</a>
   <a href="#industri">Industri</a>
   <a href="#pengiriman">Pengiriman</a>
   <a href="#faq">FAQ</a>
@@ -261,139 +272,6 @@
   </div>
 </section>
 
-<!-- ============ VIDEO SHOWCASE ============ -->
-<section class="section showcase" id="tentang" data-screen-label="Video Showcase">
-  <div class="container">
-    <div class="showcase-grid">
-
-      <div class="showcase-copy reveal">
-        <span class="overline eyebrow-rule">Tentang Kami</span>
-        <h2 class="h-sec on-navy">Kemasan yang bisa<br><em class="script">diandalkan.</em></h2>
-        <p>ROSH Plastic hadir untuk menyediakan solusi kemasan makanan yang terjamin, terjangkau, dan dapat diandalkan, dengan pengelolaan rantai pasok yang menjaga kualitas produk, ketersediaan, dan pengiriman.</p>
-        <p>Kami terbuka untuk semua skala usaha, dari UMKM hingga korporasi, terutama bisnis makanan, minuman, dan HOREKA. Sudah dipercaya oleh 2.000+ pelanggan.</p>
-        <ul>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <span><b>Mudah dipesan.</b> Cukup lewat WhatsApp, mulai dari 1 dus.</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <span><b>Bisa diandalkan.</b> Kami transparan sejak awal soal stok: ready atau tidak.</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            <span><b>Terima beres.</b> Dari pemesanan sampai depan pintu, free ongkir Jabodetabek.</span>
-          </li>
-        </ul>
-        <div class="showcase-cta">
-          <a class="btn btn-wa" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20tertarik%20dengan%20produk%20kemasan." target="_blank" rel="noopener">
-            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 0C7.2 0 0 7.2 0 16c0 2.8.7 5.5 2.1 7.9L0 32l8.3-2.2C10.6 31.2 13.3 32 16 32c8.8 0 16-7.2 16-16S24.8 0 16 0zm0 29.3c-2.5 0-4.9-.7-7-1.9l-.5-.3-4.9 1.3 1.3-4.8-.3-.5c-1.4-2.2-2.1-4.7-2.1-7.1C2.5 8.6 8.6 2.5 16 2.5S29.5 8.6 29.5 16 23.4 29.3 16 29.3zm7.4-9.9c-.4-.2-2.4-1.2-2.7-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.7-.6-3.2-2-1.2-1.1-2-2.4-2.2-2.8-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.3 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.4-1 2.7-1.9.3-.9.3-1.7.2-1.9-.1-.2-.3-.3-.7-.5z"/></svg>
-            Pesan via WhatsApp
-          </a>
-        </div>
-      </div>
-
-      <figure class="reel-frame reveal d2">
-        <div class="reel-glow"></div>
-        <div class="reel-wrap">
-          <video data-autoplay src="assets/product-reel-web.mp4" poster="assets/product-reel-poster.webp" preload="none" muted loop playsinline></video>
-          <figcaption class="photo-cap">kemasan kami, setiap hari</figcaption>
-        </div>
-      </figure>
-
-    </div>
-    <div class="about-vm reveal">
-      <div class="vm-card">
-        <h3>Visi</h3>
-        <p>Menjadi penyedia kemasan dengan rantai pasok terbaik dan tempat belanja kemasan satu pintu (<em>one-stop shopping</em>).</p>
-      </div>
-      <div class="vm-card">
-        <h3>Misi</h3>
-        <ul>
-          <li>Mengirim barang dengan cepat dan tepat.</li>
-          <li>Melayani retur untuk pelanggan yang mengalami kendala kemasan (syarat dan ketentuan berlaku).</li>
-          <li>Menjaga ketersediaan stok dengan metode yang terus dikembangkan.</li>
-        </ul>
-      </div>
-      <div class="vm-card">
-        <h3>Nilai Kami</h3>
-        <ul>
-          <li>Konsisten</li>
-          <li>Berkualitas</li>
-          <li>Tepat waktu</li>
-          <li>Dapat diandalkan</li>
-        </ul>
-      </div>
-    </div>
-    <p class="about-pt">PT Roshan Strategi Nusantara (utama) &middot; PT Roshan Kemasan Plastindo</p>
-  </div>
-</section>
-
-
-<!-- ============ BRANDS ============ -->
-<section class="section brands-section" id="brand" data-screen-label="Brand">
-  <!-- floating cup illustration on the right of the brand cards -->
-  <div class="section-art art-float-right" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/art-floating-cup.webp" alt="" /></div>
-  <div class="container">
-    <div class="sec-head center reveal">
-      <span class="overline eyebrow-rule">Brand di Bawah ROSH</span>
-      <h2 class="h-sec">Produk dari brand<br>yang sudah <em class="script">terpercaya.</em></h2>
-      <p class="lead">ROSH adalah distributor resmi untuk tiga brand kemasan food grade terkemuka di Indonesia.</p>
-    </div>
-    <div class="brands-grid">
-
-      <div class="brand-card reveal">
-        <div class="brand-logo-area">
-          <img loading="lazy" decoding="async" src="assets/logo-otipack.webp" alt="OTIPack" style="max-height:145px;max-width:90%;width:auto;object-fit:contain;transform:scale(1.5);transform-origin:center;" />
-          <span class="brand-tag halal">✅ Food Grade</span>
-        </div>
-        <div class="brand-body">
-          <h3>OTI Pack</h3>
-          <p class="desc">Kemasan food grade bersertifikat halal — pilihan utama untuk catering, cloud kitchen, dan bisnis makanan yang mengutamakan keamanan &amp; kepercayaan konsumen.</p>
-          <div class="brand-prodlist">
-            <span>Thinwall Container</span>
-            <span>Thinwall Bowl</span>
-            <span>Sauce Cup</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="brand-card reveal d1">
-        <div class="brand-logo-area">
-          <img loading="lazy" decoding="async" src="assets/logo-kingmin.webp" alt="KingMin" />
-          <span class="brand-tag premium">⭐ Premium Quality</span>
-        </div>
-        <div class="brand-body">
-          <h3>KingMin</h3>
-          <p class="desc">Kemasan plastik premium dengan daya tahan tinggi — ideal untuk restoran, hotel, dan bisnis F&amp;B yang membutuhkan kemasan berkualitas konsisten dalam volume besar.</p>
-          <div class="brand-prodlist">
-            <span>Gelas Cup</span>
-            <span>Thinwall Rectangle</span>
-            <span>Bowl Round</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="brand-card reveal d2">
-        <div class="brand-logo-area">
-          <img loading="lazy" decoding="async" src="assets/logo-perisai.webp" alt="Perisai Cup" />
-          <span class="brand-tag antibocor">💧 Anti Bocor</span>
-        </div>
-        <div class="brand-body">
-          <h3>Perisai Cup</h3>
-          <p class="desc">Spesialis cup minuman dan dessert — jernih, kuat, anti bocor. Pilihan terpercaya untuk kafe, minuman kekinian, dan gerai dessert.</p>
-          <div class="brand-prodlist">
-            <span>Gelas Cup PP</span>
-            <span>Cup Jelly &amp; Mika</span>
-            <span>Cup AMDK</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
 <!-- ============ PRODUCTS ============ -->
 <section class="section products" id="produk" data-screen-label="Produk">
   <!-- packaging stack illustration -->
@@ -412,6 +290,7 @@
         <div class="prod-body">
           <h3><a href="thinwall.html">Thinwall</a></h3>
           <p class="desc">Wadah makanan food grade: ringan, kuat, dan stackable. Rectangle, Square, Bowl, Round, Bento, dan Sauce Cup.</p>
+          <div class="card-brands"><img loading="lazy" decoding="async" src="assets/brand-otipack.webp" alt="OTIPack" /><span class="halal-pill">Halal Certified</span></div>
           <details class="po-list tw-root"><summary>Lihat jenis dan ukuran</summary><details class="tw-sub"><summary>Rectangle <span>7 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OT200</td><td>200 ml · atas 13 x 9 cm · tinggi 4 cm</td><td>500 pcs</td></tr><tr><td>OT250</td><td>250 ml · atas 13 x 10 cm · tinggi 5 cm</td><td>500 pcs</td></tr><tr><td>OT300</td><td>300 ml · atas 13 x 10 cm · tinggi 6 cm</td><td>500 pcs</td></tr><tr><td>OT500</td><td>500 ml · atas 16 x 11 cm · tinggi 4,5 cm</td><td>500 pcs</td></tr><tr><td>OT650</td><td>650 ml · atas 17,5 x 12 cm · tinggi 4,8 cm</td><td>500 pcs</td></tr><tr><td>OT750</td><td>750 ml · atas 17,5 x 12,5 cm · tinggi 5,5 cm</td><td>500 pcs</td></tr><tr><td>OT1000</td><td>1000 ml · atas 17,5 x 13 cm · tinggi 7,5 cm</td><td>500 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Square <span>5 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTK350</td><td>350 ml · atas 10 x 10 cm · tinggi 5,5 cm</td><td>500 pcs</td></tr><tr><td>OTK1000</td><td>1000 ml · atas 15 x 15 cm · tinggi 5,5 cm</td><td>500 pcs</td></tr><tr><td>OTK1500</td><td>1500 ml · atas 18 x 18 cm · tinggi 7,5 cm</td><td>300 pcs</td></tr><tr><td>OTK2000</td><td>2000 ml · atas 20 x 20 cm · tinggi 7 cm</td><td>150 pcs</td></tr><tr><td>OTK3000</td><td>3000 ml · atas 20 x 20 cm · tinggi 9 cm</td><td>150 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Bowl <span>6 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTB200</td><td>200 ml · diameter 10 cm · tinggi 4,5 cm</td><td>500 pcs</td></tr><tr><td>OTB300</td><td>300 ml · diameter 9,8 cm · tinggi 6,2 cm</td><td>500 pcs</td></tr><tr><td>OTB400</td><td>400 ml · diameter 11,8 cm · tinggi 6,7 cm</td><td>500 pcs</td></tr><tr><td>OTB500</td><td>500 ml · diameter 11,8 cm · tinggi 7 cm</td><td>500 pcs</td></tr><tr><td>OTB750</td><td>750 ml · diameter 15 cm · tinggi 8,3 cm</td><td>300 pcs</td></tr><tr><td>OTB1000</td><td>1000 ml · diameter 15 cm · tinggi 8,7 cm</td><td>300 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Round <span>2 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTR300</td><td>300 ml · diameter 10 cm · tinggi 5,8 cm</td><td>500 pcs</td></tr><tr><td>OTR450</td><td>450 ml · diameter 11,8 cm · tinggi 6,4 cm</td><td>500 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Bento <span>3 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTH-1</td><td>Bento 4 sekat, tutup tinggi · 22 x 16 x 4,5 cm</td><td>300 pcs</td></tr><tr><td>OTH-2</td><td>Bento 4 sekat, tutup tinggi · 22 x 16 x 4,5 cm</td><td>300 pcs</td></tr><tr><td>OTH-3</td><td>Bento 4 sekat, tutup datar · 22 x 16 x 4,5 cm</td><td>300 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Sauce Cup <span>5 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTG25</td><td>25 ml · diameter 4 cm · tinggi 3,5 cm</td><td>1500 pcs</td></tr><tr><td>OTG35</td><td>35 ml · diameter 4 cm · tinggi 2,5 cm</td><td>1200 pcs</td></tr><tr><td>OTG60</td><td>60 ml · diameter 6 cm · tinggi 3,5 cm</td><td>1200 pcs</td></tr><tr><td>OTG100</td><td>100 ml · diameter 7 cm · tinggi 4,2 cm</td><td>1000 pcs</td></tr><tr><td>OTG150</td><td>150 ml · diameter 7 cm · tinggi 6,4 cm</td><td>1000 pcs</td></tr></table></div></details><p>Ukuran dapat berbeda ±2 mm.</p></details>
           <div class="prod-foot">
             <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Thinwall." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
@@ -431,6 +310,7 @@
         <div class="prod-body">
           <h3><a href="gelas-cup.html">Gelas Cup</a></h3>
           <p class="desc">Gelas cup PP jernih untuk minuman dingin &amp; panas. Tersedia Oval, Datar, dan Slim. Tidak termasuk tutup.</p>
+          <div class="card-brands"><img loading="lazy" decoding="async" src="assets/brand-kingmin.webp" alt="KingMin" /><img loading="lazy" decoding="async" src="assets/brand-perisai.webp" alt="Perisai Cup" /></div>
           <div class="prod-sizes"><span>10 oz</span><span>12 oz</span><span>14 oz</span><span>16 oz</span><span>18 oz</span><span>22 oz</span></div>
           <details class="po-list tw-root"><summary>Lihat jenis dan ukuran</summary><details class="tw-sub"><summary>Cup PP Oval<span>12–22 oz</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Oval 12 oz</td><td>diameter 9 cm · tinggi 9,5 cm</td><td>1000 pcs</td></tr><tr><td>Oval 14 oz</td><td>diameter 9 cm · tinggi 10 cm</td><td>1000 pcs</td></tr><tr><td>Oval 16 oz</td><td>diameter 9 cm · tinggi 11,5 cm</td><td>1000 pcs</td></tr><tr><td>Oval 18 oz</td><td>diameter 9 cm · tinggi 13,5 cm</td><td>1000 pcs</td></tr><tr><td>Oval 22 oz</td><td>diameter 9,3 cm · tinggi 15,5 cm</td><td>1000 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Cup PP Datar<span>10–22 oz</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Datar 10 oz</td><td>diameter 9 cm · tinggi 7,5 cm</td><td>2000 pcs</td></tr><tr><td>Datar 12 oz</td><td>diameter 9 cm · tinggi 9,5 cm</td><td>2000 pcs</td></tr><tr><td>Datar 14 oz</td><td>diameter 9 cm · tinggi 10 cm</td><td>2000 pcs</td></tr><tr><td>Datar 16 oz</td><td>diameter 9 cm · tinggi 11,5 cm</td><td>2000 pcs</td></tr><tr><td>Datar 18 oz</td><td>diameter 9 cm · tinggi 13,5 cm</td><td>1000 pcs</td></tr><tr><td>Datar 22 oz</td><td>diameter 9,3 cm · tinggi 15,5 cm</td><td>1000 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Cup PP Slim<span>22 oz</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Slim 22 oz Oval</td><td>diameter 9 cm · tinggi 17 cm</td><td>1000 pcs</td></tr><tr><td>Slim 22 oz Datar</td><td>diameter 9 cm · tinggi 17 cm</td><td>1000 pcs</td></tr></table></div></details><p>Ukuran dapat berbeda ±2 mm. Gelas tidak termasuk tutup.</p></details>
           <div class="prod-foot">
@@ -444,6 +324,7 @@
         <div class="prod-body">
           <h3><a href="gelas-cup.html">Cup AMDK 220 ml</a></h3>
           <p class="desc">Cup air minum dalam kemasan — ringan, transparan, dan food grade. Pilihan gramasi 1.9–2.5 gram.</p>
+          <div class="card-brands"><img loading="lazy" decoding="async" src="assets/brand-perisai.webp" alt="Perisai Cup" /></div>
           <div class="prod-sizes"><span>220 ml</span><span>1.9 g</span><span>2.1 g</span><span>2.5 g</span></div>
           <details class="po-list"><summary>Lihat 3 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Cup 220 ml 1,9 g</td><td>220 ml</td><td>2000 pcs</td></tr><tr><td>Cup 220 ml 2,1 g</td><td>220 ml</td><td>2000 pcs</td></tr><tr><td>Cup 220 ml 2,5 g</td><td>220 ml</td><td>2000 pcs</td></tr></table></div><p>Ukuran dapat berbeda ±2 mm.</p></details>
           <div class="prod-foot">
@@ -457,6 +338,7 @@
         <div class="prod-body">
           <h3><a href="gelas-cup.html">Cup Jelly &amp; Dessert</a></h3>
           <p class="desc">Cup jelly, pudding, agar, &amp; dessert — jernih, higienis, dan ekonomis. Termasuk cup 120 ml tutup ulir.</p>
+          <div class="card-brands"><img loading="lazy" decoding="async" src="assets/brand-perisai.webp" alt="Perisai Cup" /></div>
           <div class="prod-sizes"><span>55 ml</span><span>65 ml</span><span>120 ml Ulir</span><span>Jelly Agar</span></div>
           <details class="po-list"><summary>Lihat 4 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Cup Jelly 55 ml</td><td>55 ml · 1,2 g</td><td>4000 pcs / 2000 pcs</td></tr><tr><td>Cup Jelly 65 ml</td><td>65 ml · 1,2 g</td><td>4000 pcs / 2000 pcs</td></tr><tr><td>Cup Jelly Agar 65 ml</td><td>65 ml · 1,2 g</td><td>4000 pcs</td></tr><tr><td>Gelas Mika Ulir</td><td>120 ml · 2,1 g</td><td>2000 pcs</td></tr></table></div><p>Ukuran dapat berbeda ±2 mm.</p></details>
           <div class="prod-foot">
@@ -471,7 +353,7 @@
         <div class="prod-body">
           <h3>Wrapping Film</h3>
           <p class="po-badge">Preorder 7–14 hari</p>
-          <p class="desc">Best Fresh, Best Cling, Cheffy, dan Raypin.</p><div class="po-logos"><img loading="lazy" src="assets/preorder/logo-bestfresh.png" width="100" height="100" alt="Logo Best Fresh"><img loading="lazy" src="assets/preorder/logo-cheffy.png" width="141" height="100" alt="Logo Cheffy"></div>
+          <p class="desc">Best Fresh, Best Cling, Cheffy, dan Raypin.</p><div class="po-logos"><img loading="lazy" src="assets/brand-bestfresh.webp" width="100" height="100" alt="Logo Best Fresh"><img loading="lazy" src="assets/preorder/logo-cheffy.png" width="141" height="100" alt="Logo Cheffy"><img loading="lazy" decoding="async" src="assets/brand-bestcling.webp" alt="Best Cling" /></div>
           <details class="po-list"><summary>Lihat 39 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Best Fresh Film 20</td><td>20 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 25</td><td>25 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 35</td><td>35 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 40</td><td>40 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 60</td><td>60 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 25 STE05</td><td>25 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 30 STE05</td><td>30 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 40 STE05</td><td>40 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 45 STE05</td><td>45 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 20</td><td>20 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 25</td><td>25 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 35</td><td>35 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 40</td><td>40 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 25 STE05</td><td>25 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 30 STE05</td><td>30 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 40 STE05</td><td>40 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 45 STE05</td><td>45 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh T30</td><td>30 cm x 30 m</td><td>24 roll</td></tr><tr><td>Best Fresh T30 Refill</td><td>30 cm x 30 m</td><td>48 roll</td></tr><tr><td>Best Fresh T38</td><td>38 cm x 15 m</td><td>24 roll</td></tr><tr><td>Wrapping Film (IB)</td><td>30 cm x 300 m</td><td>6 roll</td></tr><tr><td>Wrapping Film (IB)</td><td>45 cm x 300 m</td><td>6 roll</td></tr><tr><td>Cling Wrap Mini</td><td>5 cm x 500 m</td><td>72 roll</td></tr><tr><td>Best Cling T30</td><td>30 cm x 15 m</td><td>24 roll</td></tr><tr><td>Best Cling T38</td><td>38 cm x 15 m</td><td>24 roll</td></tr><tr><td>Best Cling T45</td><td>45 cm x 15 m</td><td>24 roll</td></tr><tr><td>Best Cling 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Cling 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film T3015</td><td>30 cm x 15 m</td><td>24 roll</td></tr><tr><td>Cheffy Film T4515</td><td>45 cm x 15 m</td><td>24 roll</td></tr><tr><td>Raypin Film 25</td><td>25 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 35</td><td>35 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 40</td><td>40 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr></table></div></details>
           <div class="prod-foot">
             <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Wrapping%20Film%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
@@ -638,6 +520,97 @@
     </div>
     <p class="prod-note">Produk berlabel <b>Preorder 7–14 hari</b> tidak termasuk pengiriman H+1, tetapi tetap <b>free ongkir Jabodetabek</b>.</p>
     <p class="prod-note">Butuh produk lain atau kebutuhan partai besar? <a class="prod-link" style="display:inline-flex" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20produk%20lainnya." target="_blank" rel="noopener">Hubungi tim kami</a></p>
+  </div>
+</section>
+
+<!-- ============ VIDEO SHOWCASE ============ -->
+<section class="section showcase" id="tentang" data-screen-label="Video Showcase">
+  <div class="container">
+    <div class="showcase-grid">
+
+      <div class="showcase-copy reveal">
+        <span class="overline eyebrow-rule">Tentang Kami</span>
+        <h2 class="h-sec on-navy">Kemasan yang bisa<br><em class="script">diandalkan.</em></h2>
+        <p>ROSH Plastic hadir untuk menyediakan solusi kemasan makanan yang terjamin, terjangkau, dan dapat diandalkan, dengan pengelolaan rantai pasok yang menjaga kualitas produk, ketersediaan, dan pengiriman.</p>
+        <p>Kami terbuka untuk semua skala usaha, dari UMKM hingga korporasi, terutama bisnis makanan, minuman, dan HOREKA. Sudah dipercaya oleh 2.000+ pelanggan.</p>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><b>Mudah dipesan.</b> Cukup lewat WhatsApp, mulai dari 1 dus.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><b>Bisa diandalkan.</b> Kami transparan sejak awal soal stok: ready atau tidak.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><b>Terima beres.</b> Dari pemesanan sampai depan pintu, free ongkir Jabodetabek.</span>
+          </li>
+        </ul>
+        <div class="showcase-cta">
+          <a class="btn btn-wa" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20tertarik%20dengan%20produk%20kemasan." target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 0C7.2 0 0 7.2 0 16c0 2.8.7 5.5 2.1 7.9L0 32l8.3-2.2C10.6 31.2 13.3 32 16 32c8.8 0 16-7.2 16-16S24.8 0 16 0zm0 29.3c-2.5 0-4.9-.7-7-1.9l-.5-.3-4.9 1.3 1.3-4.8-.3-.5c-1.4-2.2-2.1-4.7-2.1-7.1C2.5 8.6 8.6 2.5 16 2.5S29.5 8.6 29.5 16 23.4 29.3 16 29.3zm7.4-9.9c-.4-.2-2.4-1.2-2.7-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.7-.6-3.2-2-1.2-1.1-2-2.4-2.2-2.8-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.7c-.2 0-.6.1-1 .5-.3.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.3 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.4-1 2.7-1.9.3-.9.3-1.7.2-1.9-.1-.2-.3-.3-.7-.5z"/></svg>
+            Pesan via WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <figure class="reel-frame reveal d2">
+        <div class="reel-glow"></div>
+        <div class="reel-wrap">
+          <video data-autoplay src="assets/product-reel-web.mp4" poster="assets/product-reel-poster.webp" preload="none" muted loop playsinline></video>
+          <figcaption class="photo-cap">kemasan kami, setiap hari</figcaption>
+        </div>
+      </figure>
+
+    </div>
+    <div class="about-vm reveal">
+      <div class="vm-card">
+        <h3>Visi</h3>
+        <p>Menjadi penyedia kemasan dengan rantai pasok terbaik dan tempat belanja kemasan satu pintu (<em>one-stop shopping</em>).</p>
+      </div>
+      <div class="vm-card">
+        <h3>Misi</h3>
+        <ul>
+          <li>Mengirim barang dengan cepat dan tepat.</li>
+          <li>Melayani retur untuk pelanggan yang mengalami kendala kemasan (syarat dan ketentuan berlaku).</li>
+          <li>Menjaga ketersediaan stok dengan metode yang terus dikembangkan.</li>
+        </ul>
+      </div>
+      <div class="vm-card">
+        <h3>Nilai Kami</h3>
+        <ul>
+          <li>Konsisten</li>
+          <li>Berkualitas</li>
+          <li>Tepat waktu</li>
+          <li>Dapat diandalkan</li>
+        </ul>
+      </div>
+    </div>
+    <p class="about-pt">PT Roshan Strategi Nusantara (utama) &middot; PT Roshan Kemasan Plastindo</p>
+  </div>
+</section>
+
+
+<!-- ============ BRANDS ============ -->
+<section class="section brands-section" id="brand" data-screen-label="Brand">
+  <!-- floating cup illustration on the right of the brand cards -->
+  <div class="section-art art-float-right" aria-hidden="true"><img loading="lazy" decoding="async" src="assets/art-floating-cup.webp" alt="" /></div>
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="overline eyebrow-rule">Brand di Bawah ROSH</span>
+      <h2 class="h-sec">Produk dari brand<br>yang sudah <em class="script">terpercaya.</em></h2>
+      <p class="lead">Kami menyediakan produk-produk dari brand ini.</p>
+    </div>
+    <div class="brand-tiles reveal">
+      <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-otipack.webp" alt="OTIPack" /><span class="halal-pill">Halal Certified</span></div>
+      <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-kingmin.webp" alt="KingMin" /></div>
+      <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-perisai.webp" alt="Perisai Cup" /></div>
+        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-bestfresh.webp" alt="Best Fresh" /><span class="halal-pill">Halal Certified</span></div>
+        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/preorder/logo-cheffy.png" alt="Cheffy" /></div>
+        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-bestcling.webp" alt="Best Cling" /></div>
+        <div class="brand-tile"><b>Raypin</b></div>
+    </div>
   </div>
 </section>
 
