@@ -1,3 +1,7 @@
+/* Font disimpan sendiri supaya tidak menunggu server lain */
+@font-face{font-family:"Bricolage Grotesque";src:url(assets/fonts/bricolage.woff2) format("woff2");font-weight:400 800;font-display:swap;}
+@font-face{font-family:"Plus Jakarta Sans";src:url(assets/fonts/jakarta-sans.woff2) format("woff2");font-weight:400 700;font-display:swap;}
+@font-face{font-family:"Caveat";src:url(assets/fonts/caveat-700.woff2) format("woff2");font-weight:600 700;font-display:swap;}
 /* ============================================================
    ROSH Plastic — landing page styles
    Brand: PT Roshan Strategi Nusantara · navy #05244d
@@ -497,7 +501,7 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,.faq-q:focus-visible{
 .foot-bar{background:var(--navy-d);border-top:1px solid rgba(255,255,255,0.08);}
 .foot-bar .container{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap;}
 .foot-bar p{font-size:13px;color:rgba(255,255,255,0.45);margin:0;}
-.foot-bar .links{display:flex;gap:20px;}
+.foot-bar .links{display:flex;flex-wrap:wrap;gap:10px 20px;}
 .foot-bar .links a{font-size:13px;color:rgba(255,255,255,0.52);transition:color .15s;}
 .foot-bar .links a:hover{color:#fff;}
 

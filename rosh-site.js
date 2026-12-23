@@ -65,7 +65,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
     if (!a || typeof window.gtag !== 'function') return;
-    var area = a.closest('.mobile-menu, .nav, section[id], .prod-card, section, footer');
+    var area = a.closest('.mobile-menu, .nav, section[id], .prod-card, section, footer, main');
     var card = a.closest('.prod-card');
     var title = card && card.querySelector('h3');
     window.gtag('event', 'wa_klik_tombol', {
