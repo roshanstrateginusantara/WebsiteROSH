@@ -153,13 +153,14 @@
 .social-row a:hover span{text-decoration:underline;}
 .social-row img{width:28px;height:28px;}
 .brand-tile{position:relative;}
-.brand-tile:has(.halal-seal){padding:8px 16px 26px 8px;}
+.brand-tile:has(.halal-seal){padding:6px 18px 32px 6px;}
 .brand-tile:has(.halal-seal) img:not(.halal-seal){max-height:100%;min-height:0;}
-.brand-tile img.halal-seal{position:absolute;right:-10px;bottom:-10px;width:58px;height:58px;max-height:none;filter:drop-shadow(0 3px 6px rgba(5,36,77,.2));}
-@media(max-width:700px){.brand-tile img.halal-seal{right:-6px;bottom:-8px;width:46px;height:46px;}}
+.brand-tile img.halal-seal{position:absolute;right:-10px;bottom:-10px;width:72px;height:72px;max-height:none;filter:drop-shadow(0 3px 6px rgba(5,36,77,.2));}
+@media(max-width:700px){.brand-tile img.halal-seal{right:-6px;bottom:-12px;width:48px;height:48px;}.brand-tile:has(.halal-seal){padding:4px 14px 38px 4px;}}
 .hero-note{margin-top:14px;color:#fff;font-weight:600;font-size:15px;}
 .hero-alt{margin-top:22px;color:rgba(255,255,255,.72);font-size:13px;}
 .hero-alt+.social-row{margin-top:2px;}
+.halal-no{margin:28px auto 0;max-width:640px;text-align:center;font-size:12.5px;line-height:1.7;color:var(--slate);overflow-wrap:anywhere;}
 </style>
 </head>
 <body>
@@ -625,14 +626,15 @@
       <p class="lead">Kami menyediakan produk-produk dari brand ini.</p>
     </div>
     <div class="brand-tiles reveal">
-      <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-otipack.webp" alt="OTIPack" /><img class="halal-seal" src="assets/halal-indonesia.webp" width="64" height="64" alt="Halal Indonesia" /></div>
+      <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-otipack.webp" alt="OTIPack" /><img class="halal-seal" src="assets/halal-indonesia-hd.webp" width="64" height="64" alt="Halal Indonesia" /></div>
       <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-kingmin.webp" alt="KingMin" /></div>
       <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-perisai.webp" alt="Perisai Cup" /></div>
-        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-bestfresh.webp" alt="Best Fresh" /><img class="halal-seal" src="assets/halal-indonesia.webp" width="64" height="64" alt="Halal Indonesia" /></div>
-        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/preorder/logo-cheffy.png" alt="Cheffy" /></div>
-        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-bestcling.webp" alt="Best Cling" /></div>
-        <div class="brand-tile"><b>Raypin</b></div>
+        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-bestfresh.webp" alt="Best Fresh" /><img class="halal-seal" src="assets/halal-indonesia-hd.webp" width="64" height="64" alt="Halal Indonesia" /></div>
+        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/preorder/logo-cheffy.png" alt="Cheffy" /><img class="halal-seal" src="assets/halal-indonesia-hd.webp" width="64" height="64" alt="Halal Indonesia" /></div>
+        <div class="brand-tile"><img loading="lazy" decoding="async" src="assets/brand-bestcling.webp" alt="Best Cling" /><img class="halal-seal" src="assets/halal-indonesia-hd.webp" width="64" height="64" alt="Halal Indonesia" /></div>
+        <div class="brand-tile"><b>Raypin</b><img class="halal-seal" src="assets/halal-indonesia-hd.webp" width="64" height="64" alt="Halal Indonesia" /></div>
     </div>
+    <p class="halal-no">Sertifikat Halal No. ID36410038774041225 (thinwall OTI Pack) dan No. ID36210018283020723 (produk tertentu Best Fresh, Cheffy, Best Cling, dan Raypin).</p>
   </div>
 </section>
 
