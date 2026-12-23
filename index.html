@@ -110,6 +110,34 @@
  ]
 }
 </script>
+<style>
+.po-card,.prod-card:has(.po-list){align-self:start;}
+.po-list p{font-size:12px;margin-top:6px;color:var(--slate);}
+.po-card .prod-media img{width:100%;height:100%;object-fit:cover;padding:0;}
+.po-badge{align-self:flex-start;margin-top:10px;padding:5px 12px;border-radius:999px;background:#fdeccb;color:#8a4b00;font-weight:700;font-size:13px;}
+.po-logos{display:flex;gap:14px;margin-top:12px;}
+.po-logos img{height:48px;width:auto;}
+.po-list{margin:14px 0;}
+.prod-card:has(.tw-root[open]){grid-column:1/-1;}
+.prod-card:has(.tw-root[open]) .prod-media{display:none;}
+.tw-sub{border:1px solid var(--line-d);border-radius:10px;padding:0 12px;margin-top:8px;}
+.po-list .tw-sub summary{padding:12px 0;}
+.tw-sub summary span{font-weight:400;opacity:.6;margin-left:6px;}
+.po-list .tw-sub .tw{margin:0 0 12px;max-height:none;}
+.po-list summary{cursor:pointer;font-weight:600;font-size:14.5px;color:var(--navy);}
+.po-list .tw{max-height:320px;overflow:auto;margin-top:10px;}
+.po-list table{width:100%;border-collapse:collapse;font-size:12.5px;}
+.po-list th,.po-list td{border:1px solid var(--line-d);padding:6px;text-align:left;vertical-align:top;}
+.showcase-copy p+p{margin-top:12px;}
+.showcase-copy li b{color:#fff;}
+.about-vm{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:64px;}
+.vm-card{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);border-radius:16px;padding:26px;color:rgba(255,255,255,.82);}
+.vm-card h3{color:#fff;font-size:20px;margin-bottom:10px;}
+.vm-card ul{margin:0;padding-left:18px;list-style:disc;}
+.vm-card li+li{margin-top:6px;}
+.about-pt{margin-top:24px;text-align:center;font-size:14px;color:rgba(255,255,255,.65);}
+@media(max-width:860px){.about-vm{grid-template-columns:1fr;margin-top:40px;}}
+</style>
 </head>
 <body>
 
@@ -239,21 +267,22 @@
     <div class="showcase-grid">
 
       <div class="showcase-copy reveal">
-        <span class="overline eyebrow-rule">Product Showcase</span>
-        <h2 class="h-sec on-navy">Lihat kemasan kami<br>dalam <em class="script">aksi nyata.</em></h2>
-        <p>Dari thinwall container hingga gelas cup — produk ROSH Plastic dirancang food grade, tampil bersih, dan tahan untuk kebutuhan bisnis setiap hari.</p>
+        <span class="overline eyebrow-rule">Tentang Kami</span>
+        <h2 class="h-sec on-navy">Kemasan yang bisa<br><em class="script">diandalkan.</em></h2>
+        <p>ROSH Plastic hadir untuk menyediakan solusi kemasan makanan yang terjamin, terjangkau, dan dapat diandalkan, dengan pengelolaan rantai pasok yang menjaga kualitas produk, ketersediaan, dan pengiriman.</p>
+        <p>Kami terbuka untuk semua skala usaha, dari UMKM hingga korporasi, terutama bisnis makanan, minuman, dan HOREKA. Sudah dipercaya oleh 2.000+ pelanggan.</p>
         <ul>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            Thinwall food grade — ringan, stackable, microwave safe
+            <span><b>Mudah dipesan.</b> Cukup lewat WhatsApp, mulai dari 1 dus.</span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            Gelas cup PP jernih — cocok untuk minuman dingin &amp; panas
+            <span><b>Bisa diandalkan.</b> Kami transparan sejak awal soal stok: ready atau tidak.</span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-            Sauce cup &amp; dessert cup — anti tumpah, higienis, ekonomis
+            <span><b>Terima beres.</b> Dari pemesanan sampai depan pintu, free ongkir Jabodetabek.</span>
           </li>
         </ul>
         <div class="showcase-cta">
@@ -273,6 +302,30 @@
       </figure>
 
     </div>
+    <div class="about-vm reveal">
+      <div class="vm-card">
+        <h3>Visi</h3>
+        <p>Menjadi penyedia kemasan dengan rantai pasok terbaik dan tempat belanja kemasan satu pintu (<em>one-stop shopping</em>).</p>
+      </div>
+      <div class="vm-card">
+        <h3>Misi</h3>
+        <ul>
+          <li>Mengirim barang dengan cepat dan tepat.</li>
+          <li>Melayani retur untuk pelanggan yang mengalami kendala kemasan (syarat dan ketentuan berlaku).</li>
+          <li>Menjaga ketersediaan stok dengan metode yang terus dikembangkan.</li>
+        </ul>
+      </div>
+      <div class="vm-card">
+        <h3>Nilai Kami</h3>
+        <ul>
+          <li>Konsisten</li>
+          <li>Berkualitas</li>
+          <li>Tepat waktu</li>
+          <li>Dapat diandalkan</li>
+        </ul>
+      </div>
+    </div>
+    <p class="about-pt">PT Roshan Strategi Nusantara (utama) &middot; PT Roshan Kemasan Plastindo</p>
   </div>
 </section>
 
@@ -357,45 +410,29 @@
       <article class="prod-card reveal">
         <div class="prod-media"><span class="prod-tag">Wadah Makanan</span><img loading="lazy" decoding="async" src="assets/prod-thinwall-rectangle.webp?v=2" alt="Thinwall container kotak untuk kemasan makanan" /></div>
         <div class="prod-body">
-          <h3><a href="thinwall.html">Thinwall Container</a></h3>
-          <p class="desc">Wadah makanan food grade — ringan, kuat, stackable, dan microwave safe. Tersedia Rectangle, Square, &amp; Bento bersekat.</p>
-          <div class="prod-sizes"><span>200 ml</span><span>250 ml</span><span>300 ml</span><span>350 ml</span><span>500 ml</span><span>650 ml</span><span>750 ml</span><span>1000 ml</span><span>1500 ml</span><span>2000 ml</span><span>3000 ml</span></div>
+          <h3><a href="thinwall.html">Thinwall</a></h3>
+          <p class="desc">Wadah makanan food grade: ringan, kuat, dan stackable. Rectangle, Square, Bowl, Round, Bento, dan Sauce Cup.</p>
+          <details class="po-list tw-root"><summary>Lihat jenis dan ukuran</summary><details class="tw-sub"><summary>Rectangle <span>7 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OT200</td><td>200 ml · atas 13 x 9 cm · tinggi 4 cm</td><td>500 pcs</td></tr><tr><td>OT250</td><td>250 ml · atas 13 x 10 cm · tinggi 5 cm</td><td>500 pcs</td></tr><tr><td>OT300</td><td>300 ml · atas 13 x 10 cm · tinggi 6 cm</td><td>500 pcs</td></tr><tr><td>OT500</td><td>500 ml · atas 16 x 11 cm · tinggi 4,5 cm</td><td>500 pcs</td></tr><tr><td>OT650</td><td>650 ml · atas 17,5 x 12 cm · tinggi 4,8 cm</td><td>500 pcs</td></tr><tr><td>OT750</td><td>750 ml · atas 17,5 x 12,5 cm · tinggi 5,5 cm</td><td>500 pcs</td></tr><tr><td>OT1000</td><td>1000 ml · atas 17,5 x 13 cm · tinggi 7,5 cm</td><td>500 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Square <span>5 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTK350</td><td>350 ml · atas 10 x 10 cm · tinggi 5,5 cm</td><td>500 pcs</td></tr><tr><td>OTK1000</td><td>1000 ml · atas 15 x 15 cm · tinggi 5,5 cm</td><td>500 pcs</td></tr><tr><td>OTK1500</td><td>1500 ml · atas 18 x 18 cm · tinggi 7,5 cm</td><td>300 pcs</td></tr><tr><td>OTK2000</td><td>2000 ml · atas 20 x 20 cm · tinggi 7 cm</td><td>150 pcs</td></tr><tr><td>OTK3000</td><td>3000 ml · atas 20 x 20 cm · tinggi 9 cm</td><td>150 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Bowl <span>6 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTB200</td><td>200 ml · diameter 10 cm · tinggi 4,5 cm</td><td>500 pcs</td></tr><tr><td>OTB300</td><td>300 ml · diameter 9,8 cm · tinggi 6,2 cm</td><td>500 pcs</td></tr><tr><td>OTB400</td><td>400 ml · diameter 11,8 cm · tinggi 6,7 cm</td><td>500 pcs</td></tr><tr><td>OTB500</td><td>500 ml · diameter 11,8 cm · tinggi 7 cm</td><td>500 pcs</td></tr><tr><td>OTB750</td><td>750 ml · diameter 15 cm · tinggi 8,3 cm</td><td>300 pcs</td></tr><tr><td>OTB1000</td><td>1000 ml · diameter 15 cm · tinggi 8,7 cm</td><td>300 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Round <span>2 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTR300</td><td>300 ml · diameter 10 cm · tinggi 5,8 cm</td><td>500 pcs</td></tr><tr><td>OTR450</td><td>450 ml · diameter 11,8 cm · tinggi 6,4 cm</td><td>500 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Bento <span>3 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTH-1</td><td>Bento 4 sekat, tutup tinggi · 22 x 16 x 4,5 cm</td><td>300 pcs</td></tr><tr><td>OTH-2</td><td>Bento 4 sekat, tutup tinggi · 22 x 16 x 4,5 cm</td><td>300 pcs</td></tr><tr><td>OTH-3</td><td>Bento 4 sekat, tutup datar · 22 x 16 x 4,5 cm</td><td>300 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Sauce Cup <span>5 ukuran</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>OTG25</td><td>25 ml · diameter 4 cm · tinggi 3,5 cm</td><td>1500 pcs</td></tr><tr><td>OTG35</td><td>35 ml · diameter 4 cm · tinggi 2,5 cm</td><td>1200 pcs</td></tr><tr><td>OTG60</td><td>60 ml · diameter 6 cm · tinggi 3,5 cm</td><td>1200 pcs</td></tr><tr><td>OTG100</td><td>100 ml · diameter 7 cm · tinggi 4,2 cm</td><td>1000 pcs</td></tr><tr><td>OTG150</td><td>150 ml · diameter 7 cm · tinggi 6,4 cm</td><td>1000 pcs</td></tr></table></div></details><p>Ukuran dapat berbeda ±2 mm.</p></details>
           <div class="prod-foot">
-            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Thinwall%20Container." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Thinwall." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </div>
       </article>
 
-      <article class="prod-card reveal d1">
-        <div class="prod-media"><span class="prod-tag">Mangkuk</span><img loading="lazy" decoding="async" src="assets/prod-thinwall-bowl.webp?v=2" alt="Thinwall Bowl & Round" /></div>
-        <div class="prod-body">
-          <h3><a href="thinwall.html">Thinwall Bowl &amp; Round</a></h3>
-          <p class="desc">Mangkuk bulat dasar melengkung &amp; datar untuk menu berkuah — sup, bakso, hingga rice bowl.</p>
-          <div class="prod-sizes"><span>200 ml</span><span>300 ml</span><span>400 ml</span><span>450 ml</span><span>500 ml</span><span>750 ml</span><span>1000 ml</span></div>
-          <div class="prod-foot">
-            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Thinwall%20Bowl%20%26%20Round." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          </div>
-        </div>
-      </article>
 
-      <article class="prod-card reveal d2">
-        <div class="prod-media"><span class="prod-tag">Saus &amp; Sambal</span><img loading="lazy" decoding="async" src="assets/prod-thinwall-saucecup.webp?v=2" alt="Thinwall Sauce Cup" /></div>
-        <div class="prod-body">
-          <h3><a href="thinwall.html">Thinwall Sauce Cup</a></h3>
-          <p class="desc">Cup saus, sambal, &amp; dressing dengan tutup terpisah — anti tumpah, praktis untuk take away.</p>
-          <div class="prod-sizes"><span>25 ml</span><span>35 ml</span><span>60 ml</span><span>100 ml</span><span>150 ml</span></div>
-          <div class="prod-foot">
-            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Thinwall%20Sauce%20Cup." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          </div>
-        </div>
-      </article>
+
+
+
+
+
 
       <article class="prod-card reveal">
-        <div class="prod-media"><span class="prod-tag">Minuman</span><img loading="lazy" decoding="async" src="assets/cups-white.webp" alt="Gelas cup plastik PP" /></div>
+        <div class="prod-media"><span class="prod-tag">Minuman</span><img loading="lazy" decoding="async" src="assets/prod-gelas-cup.webp" alt="Gelas cup plastik PP" /></div>
         <div class="prod-body">
           <h3><a href="gelas-cup.html">Gelas Cup</a></h3>
-          <p class="desc">Gelas cup PP jernih untuk minuman dingin &amp; panas. Tersedia bentuk Oval, Datar, dan Slim.</p>
+          <p class="desc">Gelas cup PP jernih untuk minuman dingin &amp; panas. Tersedia Oval, Datar, dan Slim. Tidak termasuk tutup.</p>
           <div class="prod-sizes"><span>10 oz</span><span>12 oz</span><span>14 oz</span><span>16 oz</span><span>18 oz</span><span>22 oz</span></div>
+          <details class="po-list tw-root"><summary>Lihat jenis dan ukuran</summary><details class="tw-sub"><summary>Cup PP Oval<span>12–22 oz</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Oval 12 oz</td><td>diameter 9 cm · tinggi 9,5 cm</td><td>1000 pcs</td></tr><tr><td>Oval 14 oz</td><td>diameter 9 cm · tinggi 10 cm</td><td>1000 pcs</td></tr><tr><td>Oval 16 oz</td><td>diameter 9 cm · tinggi 11,5 cm</td><td>1000 pcs</td></tr><tr><td>Oval 18 oz</td><td>diameter 9 cm · tinggi 13,5 cm</td><td>1000 pcs</td></tr><tr><td>Oval 22 oz</td><td>diameter 9,3 cm · tinggi 15,5 cm</td><td>1000 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Cup PP Datar<span>10–22 oz</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Datar 10 oz</td><td>diameter 9 cm · tinggi 7,5 cm</td><td>2000 pcs</td></tr><tr><td>Datar 12 oz</td><td>diameter 9 cm · tinggi 9,5 cm</td><td>2000 pcs</td></tr><tr><td>Datar 14 oz</td><td>diameter 9 cm · tinggi 10 cm</td><td>2000 pcs</td></tr><tr><td>Datar 16 oz</td><td>diameter 9 cm · tinggi 11,5 cm</td><td>2000 pcs</td></tr><tr><td>Datar 18 oz</td><td>diameter 9 cm · tinggi 13,5 cm</td><td>1000 pcs</td></tr><tr><td>Datar 22 oz</td><td>diameter 9,3 cm · tinggi 15,5 cm</td><td>1000 pcs</td></tr></table></div></details><details class="tw-sub"><summary>Cup PP Slim<span>22 oz</span></summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Slim 22 oz Oval</td><td>diameter 9 cm · tinggi 17 cm</td><td>1000 pcs</td></tr><tr><td>Slim 22 oz Datar</td><td>diameter 9 cm · tinggi 17 cm</td><td>1000 pcs</td></tr></table></div></details><p>Ukuran dapat berbeda ±2 mm. Gelas tidak termasuk tutup.</p></details>
           <div class="prod-foot">
             <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Gelas%20Cup." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
@@ -408,6 +445,7 @@
           <h3><a href="gelas-cup.html">Cup AMDK 220 ml</a></h3>
           <p class="desc">Cup air minum dalam kemasan — ringan, transparan, dan food grade. Pilihan gramasi 1.9–2.5 gram.</p>
           <div class="prod-sizes"><span>220 ml</span><span>1.9 g</span><span>2.1 g</span><span>2.5 g</span></div>
+          <details class="po-list"><summary>Lihat 3 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Cup 220 ml 1,9 g</td><td>220 ml</td><td>2000 pcs</td></tr><tr><td>Cup 220 ml 2,1 g</td><td>220 ml</td><td>2000 pcs</td></tr><tr><td>Cup 220 ml 2,5 g</td><td>220 ml</td><td>2000 pcs</td></tr></table></div><p>Ukuran dapat berbeda ±2 mm.</p></details>
           <div class="prod-foot">
             <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Cup%20AMDK%20220ml." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
@@ -420,13 +458,185 @@
           <h3><a href="gelas-cup.html">Cup Jelly &amp; Dessert</a></h3>
           <p class="desc">Cup jelly, pudding, agar, &amp; dessert — jernih, higienis, dan ekonomis. Termasuk cup 120 ml tutup ulir.</p>
           <div class="prod-sizes"><span>55 ml</span><span>65 ml</span><span>120 ml Ulir</span><span>Jelly Agar</span></div>
+          <details class="po-list"><summary>Lihat 4 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Cup Jelly 55 ml</td><td>55 ml · 1,2 g</td><td>4000 pcs / 2000 pcs</td></tr><tr><td>Cup Jelly 65 ml</td><td>65 ml · 1,2 g</td><td>4000 pcs / 2000 pcs</td></tr><tr><td>Cup Jelly Agar 65 ml</td><td>65 ml · 1,2 g</td><td>4000 pcs</td></tr><tr><td>Gelas Mika Ulir</td><td>120 ml · 2,1 g</td><td>2000 pcs</td></tr></table></div><p>Ukuran dapat berbeda ±2 mm.</p></details>
           <div class="prod-foot">
             <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20harga%20Cup%20Jelly%20%26%20Dessert." target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
           </div>
         </div>
       </article>
 
+    
+      <article class="prod-card po-card reveal">
+        <div class="prod-media"><span class="prod-tag">Wrapping</span><img src="assets/preorder/film-bestfresh.webp" width="704" height="345" alt="Wrapping film Best Fresh" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Wrapping Film</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Best Fresh, Best Cling, Cheffy, dan Raypin.</p><div class="po-logos"><img loading="lazy" src="assets/preorder/logo-bestfresh.png" width="100" height="100" alt="Logo Best Fresh"><img loading="lazy" src="assets/preorder/logo-cheffy.png" width="141" height="100" alt="Logo Cheffy"></div>
+          <details class="po-list"><summary>Lihat 39 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Best Fresh Film 20</td><td>20 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 25</td><td>25 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 35</td><td>35 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 40</td><td>40 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 60</td><td>60 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 25 STE05</td><td>25 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 30 STE05</td><td>30 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 40 STE05</td><td>40 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh Film 45 STE05</td><td>45 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 20</td><td>20 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 25</td><td>25 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 35</td><td>35 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 40</td><td>40 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 25 STE05</td><td>25 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 30 STE05</td><td>30 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 40 STE05</td><td>40 cm x 250 m</td><td>6 roll</td></tr><tr><td>Cheffy Film 45 STE05</td><td>45 cm x 250 m</td><td>6 roll</td></tr><tr><td>Best Fresh T30</td><td>30 cm x 30 m</td><td>24 roll</td></tr><tr><td>Best Fresh T30 Refill</td><td>30 cm x 30 m</td><td>48 roll</td></tr><tr><td>Best Fresh T38</td><td>38 cm x 15 m</td><td>24 roll</td></tr><tr><td>Wrapping Film (IB)</td><td>30 cm x 300 m</td><td>6 roll</td></tr><tr><td>Wrapping Film (IB)</td><td>45 cm x 300 m</td><td>6 roll</td></tr><tr><td>Cling Wrap Mini</td><td>5 cm x 500 m</td><td>72 roll</td></tr><tr><td>Best Cling T30</td><td>30 cm x 15 m</td><td>24 roll</td></tr><tr><td>Best Cling T38</td><td>38 cm x 15 m</td><td>24 roll</td></tr><tr><td>Best Cling T45</td><td>45 cm x 15 m</td><td>24 roll</td></tr><tr><td>Best Cling 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Best Cling 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr><tr><td>Cheffy Film T3015</td><td>30 cm x 15 m</td><td>24 roll</td></tr><tr><td>Cheffy Film T4515</td><td>45 cm x 15 m</td><td>24 roll</td></tr><tr><td>Raypin Film 25</td><td>25 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 30</td><td>30 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 35</td><td>35 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 40</td><td>40 cm x 500 m</td><td>6 roll</td></tr><tr><td>Raypin Film 45</td><td>45 cm x 500 m</td><td>6 roll</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Wrapping%20Film%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d1">
+        <div class="prod-media"><span class="prod-tag">Foil</span><img src="assets/preorder/foil.webp" width="701" height="344" alt="Aluminium foil Best Fresh" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Aluminium Foil</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Aluminium foil roll, termasuk ukuran kecil dan refill.</p>
+          <details class="po-list"><summary>Lihat 9 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Aluminium Foil AF 25</td><td>30 cm x 7,6 m</td><td>24 roll</td></tr><tr><td>Aluminium Foil AF 37.5</td><td>45 cm x 7,6 m</td><td>24 roll</td></tr><tr><td>Aluminium Foil Refill</td><td>30 cm x 7,6 m</td><td>24 roll</td></tr><tr><td>Aluminium Foil Refill</td><td>45 cm x 7,6 m</td><td>24 roll</td></tr><tr><td>Aluminium Foil</td><td>45 cm x 75 m</td><td>6 roll</td></tr><tr><td>Aluminium Foil</td><td>30 cm x 150 m</td><td>6 roll</td></tr><tr><td>Aluminium Foil</td><td>45 cm x 150 m</td><td>6 roll</td></tr><tr><td>Aluminium Foil Kecil Cheffy</td><td>30 cm x 5 m</td><td>48 roll</td></tr><tr><td>Aluminium Foil Kecil Cheffy</td><td>45 cm x 5 m</td><td>48 roll</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Aluminium%20Foil%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d2">
+        <div class="prod-media"><span class="prod-tag">Bakery</span><img src="assets/preorder/baking.webp" width="700" height="345" alt="Baking paper Best Fresh" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Baking Paper</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Kertas panggang roll, lembaran tube, dan mini pack. Best Fresh dan Cheffy.</p>
+          <details class="po-list"><summary>Lihat 8 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Best Fresh Baking Paper (putih/coklat)</td><td>45 cm x 75 m</td><td>6 roll</td></tr><tr><td>Best Fresh T3010 (putih/coklat)</td><td>30 cm x 10 m</td><td>24 roll</td></tr><tr><td>Best Fresh Tube (putih/coklat)</td><td>40 cm x 60 cm</td><td>24 tube</td></tr><tr><td>Best Fresh Mini Pack (putih/coklat)</td><td>40 cm x 60 cm</td><td>80 pack</td></tr><tr><td>Cheffy Baking Paper (putih/coklat)</td><td>45 cm x 75 m</td><td>6 roll</td></tr><tr><td>Cheffy T4005 (putih/coklat)</td><td>40 cm x 5 m</td><td>24 roll</td></tr><tr><td>Cheffy T3005 (putih/coklat)</td><td>30 cm x 5 m</td><td>24 roll</td></tr><tr><td>Cheffy Mini Pack (putih)</td><td>40 cm x 60 cm</td><td>80 pack</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Baking%20Paper%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal">
+        <div class="prod-media"><span class="prod-tag">Penyimpanan</span><img src="assets/preorder/zipper.webp" width="701" height="344" alt="Zipper bag Best Fresh" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Zipper Bag Best Fresh</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Zipper bag triple lock.</p>
+          <details class="po-list"><summary>Lihat 5 ukuran</summary><div class="tw"><table><tr><th>Ukuran</th><th>Isi per box</th><th>Isi per dus</th></tr><tr><td>18 x 20 cm</td><td>25 pcs</td><td>48 box</td></tr><tr><td>18 x 23 cm</td><td>25 pcs</td><td>48 box</td></tr><tr><td>25 x 35 cm</td><td>15 pcs</td><td>48 box</td></tr><tr><td>27 x 28 cm</td><td>20 pcs</td><td>48 box</td></tr><tr><td>33 x 40 cm</td><td>12 pcs</td><td>48 box</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Zipper%20Bag%20Best%20Fresh%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d1">
+        <div class="prod-media"><span class="prod-tag">Bakery</span><img src="assets/preorder/dollies.webp" width="700" height="343" alt="Dollies paper Cheffy" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Dollies Paper Cheffy</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Alas kue kertas, putih dan coklat.</p>
+          <details class="po-list"><summary>Lihat 9 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Dollies Paper Cheffy 3,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 4,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 5,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 6,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 7,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 8,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 9,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 10,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr><tr><td>Dollies Paper Cheffy 12,5&quot;</td><td>Putih atau coklat, 100 pcs per pack</td><td>20 pack</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Dollies%20Paper%20Cheffy%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d2">
+        <div class="prod-media"><span class="prod-tag">Tray</span><img src="assets/preorder/tray.webp" width="523" height="344" alt="Aluminium tray" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Aluminium Tray</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Tray aluminium berbagai bentuk dan ukuran.</p>
+          <details class="po-list"><summary>Lihat 58 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>AX – 380</td><td>Dalam 14,5 cm x 9,6 cm x 2,8 cm · Luar 16 cm x 11 cm x 3 cm</td><td>1000 pcs</td></tr><tr><td>BX – 0344</td><td>Dalam 18,7 cm x 7,4 cm x 3,7 cm · Luar 19,5 cm x 8,6 cm x 4 cm</td><td>1000 pcs</td></tr><tr><td>BX – 0345 / OX – 120</td><td>Dalam 7,4 cm x 5 cm x 3,8 cm · Luar 8,5 cm x 6 cm x 4 cm</td><td>2000 pcs</td></tr><tr><td>AX – 350</td><td>Dalam 14,5 cm x 8,6 cm x 2,8 cm · Luar 16 cm x 10 cm x 3 cm</td><td>1000 pcs</td></tr><tr><td>BX – 0350</td><td>Dalam 7,8 cm x 6,3 cm x 3,8 cm · Luar 8,5 cm x 7,5 cm x 4 cm</td><td>2000 pcs</td></tr><tr><td>BX – 0347</td><td>Dalam 18,1 cm x 17,1 cm x 3,5 cm · Luar 19,9 cm x 18,4 cm x 4,1 cm</td><td>400 pcs</td></tr><tr><td>BX – 11380</td><td>Dalam 22,4 cm x 22,4 cm x 3,5 cm · Luar 24,5 cm x 24,5 cm x 4,3 cm</td><td>500 pcs</td></tr><tr><td>BX – 11550</td><td>Dalam 18,5 cm x 18,5 cm x 4,7 cm · Luar 20,2 cm x 20,2 cm x 5,1 cm</td><td>500 pcs</td></tr><tr><td>BX – 1850</td><td>Dalam 20 cm x 9,5 cm x 5,3 cm · Luar 22,3 cm x 11,4 cm x 6,3 cm</td><td>1000 pcs</td></tr><tr><td>BX – 2151</td><td>Dalam 18 cm x 9,3 cm x 4,2 cm · Luar 20,2 cm x 11,5 cm x 5,4 cm</td><td>1000 pcs</td></tr><tr><td>BX – 2159</td><td>Dalam 15,8 cm x 7,7 cm x 4,5 cm · Luar 17,8 cm x 9,2 cm x 5,9 cm</td><td>1000 pcs</td></tr><tr><td>BX – 2173</td><td>Dalam 16,8 cm x 12 cm x 4,4 cm · Luar 18,6 cm x 13,7 cm x 5,5 cm</td><td>1000 pcs</td></tr><tr><td>BX – 2193</td><td>Dalam 22,4 cm x 17,2 cm x 3,5 cm · Luar 22,8 cm x 17,8 cm x 3,8 cm</td><td>500 pcs</td></tr><tr><td>BX – 2194</td><td>Dalam 23,8 cm x 20,3 cm x 4 cm · Luar 24,5 cm x 20,9 cm x 4,2 cm</td><td>500 pcs</td></tr><tr><td>BX – 2551</td><td>Dalam 12,5 cm x 10 cm x 4,3 cm · Luar 14,5 cm x 12,2 cm x 5,3 cm</td><td>1000 pcs</td></tr><tr><td>BX – 340</td><td>Dalam 6,3 cm x 6,3 cm x 2,5 cm · Luar 7,4 cm x 7,4 cm x 3,1 cm</td><td>2000 pcs</td></tr><tr><td>BX – 4381</td><td>Dalam 14,5 cm x 8,8 cm x 3 cm · Luar 16 cm x 10,2 cm x 3,4 cm</td><td>1000 pcs</td></tr><tr><td>BX – 52180</td><td>Dalam 28,5 cm x 18,5 cm x 3,8 cm · Luar 31,5 cm x 21,3 cm x 4,5 cm</td><td>200 pcs</td></tr><tr><td>BX – 52210</td><td>Dalam 21,1 cm x 15,8 cm x 3,7 cm · Luar 22,5 cm x 17,2 cm x 4 cm</td><td>500 pcs</td></tr><tr><td>BX – 5260</td><td>Dalam 12 cm x 6,6 cm x 3,8 cm · Luar 13,6 cm x 8 cm x 4,5 cm</td><td>1000 pcs</td></tr><tr><td>BX – 53600</td><td>Dalam 29,5 cm x 23 cm x 3,8 cm · Luar 32,4 cm x 26 cm x 4,2 cm</td><td>200 pcs</td></tr><tr><td>BX – 53920</td><td>Dalam 29 cm x 23,2 cm x 6 cm · Luar 32,4 cm x 26,3 cm x 6,5 cm</td><td>200 pcs</td></tr><tr><td>BX – 5600</td><td>Dalam 17,5 cm x 12,1 cm x 3,3 cm · Luar 19,2 cm x 13,8 cm x 3,5 cm</td><td>1000 pcs</td></tr><tr><td>BX – 6421</td><td>Dalam 20,3 cm x 13 cm x 4,4 cm · Luar 22,5 cm x 15,2 cm x 5,2 cm</td><td>2000 pcs</td></tr><tr><td>BX – 984519</td><td>Dalam 9,4 cm x 6,3 cm x 3,2 cm · Luar 10,4 cm x 7,4 cm x 3,4 cm</td><td>1000 pcs</td></tr><tr><td>OX – 100</td><td>Dalam 6,7 cm x 6,7 cm x 2,9 cm · Luar 7,6 cm x 7,6 cm x 3 cm</td><td>2000 pcs</td></tr><tr><td>OX – 1233</td><td>Dalam 16,3 cm x 15,5 cm x 4,4 cm · Luar 17,5 cm x 17,1 cm x 4,9 cm</td><td>600 pcs</td></tr><tr><td>OX – 6005</td><td>Dalam 11,7 cm x 4,9 cm x 2 cm · Luar 13 cm x 6 cm x 2,3 cm</td><td>2000 pcs</td></tr><tr><td>OX – 1350</td><td>Dalam 15 cm x 14,7 cm x 5,2 cm · Luar 18,3 cm x 16,1 cm x 5,5 cm</td><td>1000 pcs</td></tr><tr><td>OX – 1400</td><td>Dalam 18,5 cm x 18,5 cm x 4,7 cm · Luar 20,2 cm x 20,2 cm x 5,1 cm</td><td>400 pcs</td></tr><tr><td>OX - 1225</td><td>Dalam 11,1 cm x 6,9 cm x 3,8 cm · Luar 12,3 cm x 8 cm x 4,2 cm</td><td>1000 pcs</td></tr><tr><td>OX – 250</td><td>Dalam 12,1 cm x 7 cm x 3,6 cm · Luar 13,5 cm x 8,3 cm x 3,9 cm</td><td>1000 pcs</td></tr><tr><td>OX – 8550</td><td>Dalam 18,6 cm x 9,8 cm x 4 cm · Luar 21 cm x 11,9 cm x 4,5 cm</td><td>1000 pcs</td></tr><tr><td>OX – 935</td><td>Dalam 6,3 cm x 6,3 cm x 1,5 cm · Luar 7,5 cm x 7,5 cm x 1,7 cm</td><td>3000 pcs</td></tr><tr><td>RX – 1200-34</td><td>Dalam 21,3 cm x 21,3 cm x 3,8 cm · Luar 23 cm x 23 cm x 4 cm</td><td>600 pcs</td></tr><tr><td>PX – 225</td><td>Dalam 11,3 cm x 7,4 cm x 4,2 cm · Luar 12,3 cm x 8,3 cm x 4,5 cm</td><td>1000 pcs</td></tr><tr><td>RX – 0346</td><td>Dalam 5,2 cm x 5,2 cm x 3,8 cm · Luar 6,5 cm x 6,5 cm x 4,1 cm</td><td>2000 pcs</td></tr><tr><td>RX – 12250</td><td>Dalam 21,2 cm x 21,2 cm x 6,4 cm · Luar 23,6 cm x 23,6 cm x 7 cm</td><td>500 pcs</td></tr><tr><td>RX – 1230</td><td>Dalam 9,5 cm x 9,5 cm x 3,5 cm · Luar 10,9 cm x 10,9 cm x 3,8 cm</td><td>2000 pcs</td></tr><tr><td>RX – 12261</td><td>Dalam 21,6 cm x 21,6 cm x 6,4 cm · Luar 24 cm x 24 cm x 7,4 cm</td><td>500 pcs</td></tr><tr><td>RX – 1228</td><td>Dalam 8 cm x 8 cm x 3,5 cm · Luar 8,5 cm x 8,5 cm x 4 cm</td><td>2000 pcs</td></tr><tr><td>RX – 1236 / RX – 425</td><td>Dalam 15,2 cm x 15,2 cm x 2,3 cm · Luar 16,4 cm x 16,4 cm x 2,4 cm</td><td>1000 pcs</td></tr><tr><td>RX – 1249</td><td>Dalam 8,3 cm x 8,3 cm x 2,2 cm · Luar 9,2 cm x 9,2 cm x 2,7 cm</td><td>3000 pcs</td></tr><tr><td>RX – 1406 / RX 50</td><td>Dalam 4,8 cm x 4,8 cm x 2,4 cm · Luar 5,8 cm x 5,8 cm x 2,9 cm</td><td>3000 pcs</td></tr><tr><td>RX – 14071</td><td>Dalam 5,8 cm x 5,8 cm x 3,8 cm · Luar 7,3 cm x 7,3 cm x 4,3 cm</td><td>3000 pcs</td></tr><tr><td>RX – 14081</td><td>Dalam 7,6 cm x 7,6 cm x 3,3 cm · Luar 8 cm x 8 cm x 3,6 cm</td><td>3000 pcs</td></tr><tr><td>RX – 145</td><td>Dalam 8 cm x 8 cm x 3,7 cm · Luar 9 cm x 9 cm x 4 cm</td><td>1000 pcs</td></tr><tr><td>RX – 1425</td><td>Dalam 13,1 cm x 13,1 cm x 3 cm · Luar 14,7 cm x 14,7 cm x 3,6 cm</td><td>1000 pcs</td></tr><tr><td>RX – 180</td><td>Dalam 10,2 cm x 10,2 cm x 2,4 cm · Luar 11,3 cm x 11,3 cm x 2,8 cm</td><td>1000 pcs</td></tr><tr><td>RX – 2015-34</td><td>Dalam 26,5 cm x 26,5 cm x 4 cm · Luar 28,6 cm x 28,6 cm x 4,5 cm</td><td>500 pcs</td></tr><tr><td>RX – 212</td><td>Dalam 7,8 cm x 7,8 cm x 5,6 cm · Luar 9 cm x 9 cm x 6,5 cm</td><td>1000 pcs</td></tr><tr><td>RX – 209</td><td>Dalam 6,8 cm x 6,8 cm x 1,9 cm · Luar 7,8 cm x 7,8 cm x 2,1 cm</td><td>2000 pcs</td></tr><tr><td>RX – 2150</td><td>Dalam 7,7 cm x 7,7 cm x 3,6 cm · Luar 9 cm x 9 cm x 4 cm</td><td>2000 pcs</td></tr><tr><td>RX – 2700 / RX – 725</td><td>Dalam 16,2 cm x 16,2 cm x 3,5 cm · Luar 18,1 cm x 18,1 cm x 4,1 cm</td><td>1000 pcs</td></tr><tr><td>RX – 50</td><td>Dalam 5,3 cm x 5,3 cm x 2,3 cm · Luar 6 cm x 6 cm x 2,5 cm</td><td>2000 pcs</td></tr><tr><td>RX – 75</td><td>Dalam 5,8 cm x 5,8 cm x 3,3 cm · Luar 6,5 cm x 6,5 cm x 3,5 cm</td><td>2000 pcs</td></tr><tr><td>RX – Y5</td><td>Dalam 7,1 cm x 7,1 cm x 2,7 cm · Luar 8,1 cm x 8,1 cm x 3,1 cm</td><td>3000 pcs</td></tr><tr><td>RX – Y6</td><td>Dalam 6,7 cm x 6,7 cm x 5,1 cm · Luar 7 cm x 7 cm x 5,5 cm</td><td>3000 pcs</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Aluminium%20Tray%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal">
+        <div class="prod-media"><span class="prod-tag">Bakery</span><img src="assets/preorder/cupcake.webp" width="700" height="343" alt="Cupcake case" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Cupcake Case &amp; Muffin Cup</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Wadah cupcake dan muffin.</p>
+          <details class="po-list"><summary>Lihat 16 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>PET CC POLYGONAL</td><td>142 x 48 x 28 MM</td><td>4000 pcs</td></tr><tr><td>PET CC BULAT</td><td>80 x 30 MM</td><td>4000 pcs</td></tr><tr><td>PET CC POLYGONAL M</td><td>95 x 5 x 25 MM</td><td>4000 pcs</td></tr><tr><td>PET CC HALF POLYGONAL</td><td>72 x 35 MM</td><td>3000 pcs</td></tr><tr><td>PET CC BULAT KECIL</td><td>70 x 30 MM</td><td>4000 pcs</td></tr><tr><td>PET CC SQUARE M</td><td>80 x 80 x 30 MM</td><td>4000 pcs</td></tr><tr><td>PET CC TRIANGLE M</td><td>70 x 30 MM</td><td>4000 pcs</td></tr><tr><td>PET CC SQUARE</td><td>70 x 50 x 30 MM</td><td>3000 pcs</td></tr><tr><td>PET CC BULAT BESAR</td><td>11 x 25 MM</td><td>4000 pcs</td></tr><tr><td>PET CC BULAT MEDIUM</td><td>90 x 35 MM</td><td>4000 pcs</td></tr><tr><td>CURLING CC S</td><td>48 x 30 x 36 MM</td><td>3000 pcs</td></tr><tr><td>CURLING CC M</td><td>65 x 40 x 50 MM</td><td>3000 pcs</td></tr><tr><td>MUFFIN CC S</td><td>52 x 50 MM</td><td>3000 pcs</td></tr><tr><td>MUFFIN CC M</td><td>63 x 55 MM</td><td>3000 pcs</td></tr><tr><td>BRUDER MUFFIN</td><td>38 MM, 45 MM, 55 MM, 63 MM</td><td>3000 pcs</td></tr><tr><td>SQUARE CC</td><td>48 x 48 x 49 MM</td><td>3000 pcs</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Cupcake%20Case%20%26%20Muffin%20Cup%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d1">
+        <div class="prod-media"><span class="prod-tag">Bagasse</span><img src="assets/preorder/bagasse.webp" width="524" height="342" alt="Kemasan bagasse" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Bagasse (Serat Tebu)</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Lunch box, piring, mangkuk, dan tray serat tebu.</p>
+          <details class="po-list"><summary>Lihat 45 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>BAGASSE LUNCH BOX 9&quot;X 6&quot; - 2 (White)</td><td>Dalam 20,4 cm x 13,5 cm x 7,4 cm · Luar 23 cm x 15,8 cm x 8 cm</td><td>250 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 9&quot;X 6&quot; - 2 (Natural)</td><td>Dalam 20,4 cm x 13,5 cm x 7,4 cm · Luar 23 cm x 15,8 cm x 8 cm</td><td>250 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 8&quot; X 8&quot; SEKAT 3 (White)</td><td>Dalam 20,2 cm x 19 cm x 7,5 cm · Luar 22,3 cm x 20 cm x 8 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 9&quot; X 9&quot; SEKAT 3 (White)</td><td>Dalam 20,5 cm x 20 cm x 7,4 cm · Luar 23,5 cm x 22,5 cm x 8 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 8&quot; (White)</td><td>Dalam 20,2 cm x 19 cm x 7,5 cm · Luar 22,3 cm x 20 cm x 8 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 8&quot; (Natural)</td><td>Dalam 20,2 cm x 19 cm x 7,5 cm · Luar 22,3 cm x 20 cm x 8 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 9&quot; (White)</td><td>Dalam 20,5 cm x 20 cm x 7,4 cm · Luar 23,5 cm x 22,5 cm x 8 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 9&quot; (Natural)</td><td>Dalam 20,5 cm x 20 cm x 7,4 cm · Luar 23,5 cm x 22,5 cm x 8 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 7&quot;X 5&quot; (450ML) (White)</td><td>Dalam 15 cm x 9,5 cm x 3,5 cm · Luar 17,5 cm x 12,5 cm x 5,5 cm</td><td>500 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 9&quot;X 6&quot; (White)</td><td>Dalam 20,4 cm x 13,5 cm x 7,4 cm · Luar 23 cm x 15,8 cm x 8 cm</td><td>250 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 9&quot;X 6&quot; (Natural)</td><td>Dalam 20,4 cm x 13,5 cm x 7,4 cm · Luar 23 cm x 15,8 cm x 8 cm</td><td>250 pcs</td></tr><tr><td>BAGASSE BURGER BOX 6&quot; (White)</td><td>Dalam 12,5 cm x 12,3 cm x 7,5 cm · Luar 15,1 cm x 14,9 cm x 8 cm</td><td>500 pcs</td></tr><tr><td>BAGASSE PLATE 10&quot; (White)</td><td>Dalam 23 cm x 23 cm x 1,7 cm · Luar 25,8 cm x 25,8 cm x 2,2 cm</td><td>500 pcs</td></tr><tr><td>BAGASSE PLATE 9&quot; (White)</td><td>Dalam 19,8 cm x 19,8 cm x 1,5 cm · Luar 23,1 cm x 23,1 cm x 2 cm</td><td>500 pcs</td></tr><tr><td>BAGASSE PLATE 7&quot; (White)</td><td>Dalam 15,3 cm x 15,3 cm x 1,2 cm · Luar 17,8 cm x 17,8 cm x 1,8 cm</td><td>1000 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 7&quot;X 5&quot; (450ML) (Natural)</td><td>Dalam 15 cm x 9,5 cm x 3,5 cm · Luar 17,5 cm x 12,5 cm x 5,5 cm</td><td>500 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 7&quot;X 5.5&quot; (600ML) (White)</td><td>Dalam 16,5 cm x 11 cm x 6,4 cm · Luar 18,2 cm x 13,8 cm x 6,7 cm</td><td>500 pcs</td></tr><tr><td>BAGASSE LUNCH BOX 7&quot;X 5.5&quot; (600ML) (Natural)</td><td>Dalam 16,5 cm x 11 cm x 6,4 cm · Luar 18,2 cm x 13,8 cm x 6,7 cm</td><td>500 pcs</td></tr><tr><td>BAGASSE 5 COMPARTMENT (White)</td><td>Dalam 26 cm x 19,8 cm x 3,2 cm · Luar 28 cm x 21,8 cm x 3,7 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE 5 COMPARTMENT (Natural)</td><td>Dalam 26 cm x 19,8 cm x 3,2 cm · Luar 28 cm x 21,8 cm x 3,7 cm</td><td>200 pcs</td></tr><tr><td>BAGASSE LUNCH BOX (SEKAT 3) WHITE</td><td>Dalam 19,9 cm x 17,3 cm x 3 cm · Luar 22,4 cm x 19,5 cm x 3,8 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE LUNCH BOX (SEKAT 4) WHITE</td><td>Dalam 19,9 cm x 17,3 cm x 3 cm · Luar 22,4 cm x 19,5 cm x 3,8 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 260 ML (WHITE)</td><td>Dalam 13,5 cm x 8,5 cm x 2,3 cm · Luar 15,3 cm x 10,4 cm x 2,6 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 360 ML (WHITE)</td><td>Dalam 13,5 cm x 8,5 cm x 2,4 cm · Luar 15,3 cm x 10,4 cm x 3,8 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 1.000 ML (NATURAL)</td><td>Dalam 13,5 cm x 8,5 cm x 7,5 cm · Luar 15,3 cm x 10,4 cm x 8,1 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 750 ML (SKAT 2) WHITE</td><td>Dalam 15,9 cm x 10,3 cm x 5 cm · Luar 18,2 cm x 12,8 cm x 5,5 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 500 ML (NATURAL)</td><td>Dalam 15,9 cm x 10,3 cm x 2,8 cm · Luar 18,2 cm x 12,8 cm x 3,5 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 500 ML (SKAT 2) WHITE</td><td>Dalam 15,9 cm x 10,3 cm x 2,8 cm · Luar 18,2 cm x 12,8 cm x 3,5 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 650 ML (NATURAL)</td><td>Dalam 15,9 cm x 10,3 cm x 4 cm · Luar 18,2 cm x 12,8 cm x 4,6 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 750 ML (NATURAL)</td><td>Dalam 15,9 cm x 10,3 cm x 5 cm · Luar 18,2 cm x 12,8 cm x 5,5 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE RECTANGULAR CONTAINER 650 ML (SKAT 2) WHITE</td><td>Dalam 15,9 cm x 10,3 cm x 4 cm · Luar 18,2 cm x 12,8 cm x 4,6 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE SAUS CUP 2 OZ (White &amp; Natural)</td><td>Dalam 5,1 cm x 5,1 cm x 2,7 cm · Luar 6,4 cm x 6,4 cm x 3 cm</td><td>2000 pcs</td></tr><tr><td>BAGASSE LID (FLAT) (Natural)</td><td>12 / 16 OZ</td><td>1000 pcs</td></tr><tr><td>BAGASSE LID (FLIP) (Natural)</td><td>12 / 16 OZ</td><td>1000 pcs</td></tr><tr><td>BAGASSE LID (MG) (Natural)</td><td>08 OZ &amp; 12 / 16 OZ</td><td>1000 pcs</td></tr><tr><td>BAGASSE 2 CUPS TRAY (NATURAL)</td><td>Dalam 8,4 cm x 6,8 cm x 4,3 cm · Luar 21,5 cm x 10,8 cm x 4,6 cm</td><td>600 pcs</td></tr><tr><td>BAGASSE PAPER CUP 8OZ (White)</td><td>Dalam 7,3 cm x 7,3 cm x 8,5 cm · Luar 8,2 cm x 8,2 cm x 9,1 cm</td><td>1000 pcs</td></tr><tr><td>BAGASSE TWISTED TRAY (NATURAL)</td><td>Dalam 17 cm x 8 cm x 1,4 cm · Luar 18,1 cm x 9,2 cm x 1,6 cm</td><td>400 pcs</td></tr><tr><td>BAGASSE RECTANGULAR TRAY L (NATURAL)</td><td>Dalam 17 cm x 11,5 cm x 2 cm · Luar 18,7 cm x 13,1 cm x 2,5 cm</td><td>600 pcs</td></tr><tr><td>BAGASSE RECTANGULAR TRAY S (NATURAL)</td><td>Dalam 12,7 cm x 6,8 cm x 1,9 cm · Luar 14 cm x 8 cm x 2,5 cm</td><td>800 pcs</td></tr><tr><td>BAGASSE SQUARE BOWL 900 ML (WHITE)</td><td>Dalam 13,8 cm x 13,8 cm x 5,8 cm · Luar 15 cm x 15 cm x 6,3 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE SQUARE BOWL 750 ML (WHITE)</td><td>Dalam 13,8 cm x 13,8 cm x 4,5 cm · Luar 15 cm x 15 cm x 5 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE SQUARE BOWL 600 ML (WHITE)</td><td>Dalam 13,8 cm x 13,8 cm x 3,5 cm · Luar 15 cm x 15 cm x 4 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE ROUND BOWL 1.000 ML (NATURAL)</td><td>Dalam 14,3 cm x 14,3 cm x 8,7 cm · Luar 16 cm x 16 cm x 9,2 cm</td><td>300 pcs</td></tr><tr><td>BAGASSE ROUND BOWL 850 ML (WHITE)</td><td>Dalam 14,3 cm x 14,3 cm x 6,5 cm · Luar 16 cm x 16 cm x 7 cm</td><td>300 pcs</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Bagasse%20%28Serat%20Tebu%29%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d2">
+        <div class="prod-media"><span class="prod-tag">Kertas</span><img src="assets/preorder/paper.webp" width="522" height="520" alt="Paper box kertas" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Paper Box, Bowl &amp; Cup Kertas</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Food box, lunch box, bowl, dan cup sup kertas.</p>
+          <details class="po-list"><summary>Lihat 66 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>26 OZ BROWN PAPER FOOD BOX</td><td>12,5 cm x 11 cm x 6,4 cm · 760 ML</td><td>400 pcs</td></tr><tr><td>45 OZ BROWN PAPER FOOD BOX</td><td>17,4 cm x 14,3 cm x 6,6 cm · 1300 ML</td><td>400 pcs</td></tr><tr><td>55 OZ BROWN PAPER FOOD BOX</td><td>22,3 cm x 11,3 cm x 7,4 cm · 1600 ML</td><td>200 pcs</td></tr><tr><td>66 OZ BROWN PAPER FOOD BOX</td><td>21,4 cm x 16 cm x 6,3 cm · 1900 ML</td><td>200 pcs</td></tr><tr><td>26 OZ WHITE PAPER FOOD BOX</td><td>12,5 cm x 11 cm x 6,4 cm · 760 ML</td><td>400 pcs</td></tr><tr><td>45 OZ WHITE PAPER FOOD BOX</td><td>17,4 cm x 14,3 cm x 6,6 cm · 1300 ML</td><td>400 pcs</td></tr><tr><td>66 OZ WHITE PAPER FOOD BOX</td><td>21,4 cm x 16 cm x 6,3 cm · 1900 ML</td><td>200 pcs</td></tr><tr><td>26 OZ BLACK PAPER FOOD BOX</td><td>12,2 cm x 10 cm x 6,1 cm · 760 ML</td><td>400 pcs</td></tr><tr><td>45 OZ BLACK PAPER FOOD BOX</td><td>17,4 cm x 14 cm x 6,3 cm · 1300 ML</td><td>400 pcs</td></tr><tr><td>55 OZ BLACK PAPER FOOD BOX</td><td>22,3 cm x 11,3 cm x 7,4 cm · 1600 ML</td><td>200 pcs</td></tr><tr><td>66 OZ BLACK PAPER FOOD BOX</td><td>21,4 cm x 15,8 cm x 6,5 cm · 1900 ML</td><td>200 pcs</td></tr><tr><td>8 OZ WHITE PAPER CUP (SOUP) + LID</td><td>8,8 cm x 8,8 cm x 6,2 cm · 240 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>16 OZ WHITE PAPER CUP (SOUP) + LID</td><td>9,3 cm x 9,3 cm x 9,7 cm · 470 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>26 OZ WHITE PAPER CUP (SOUP) + LID</td><td>11,4 cm x 11,4 cm x 11,8 cm · 760 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>12 OZ WHITE PAPER CUP (SOUP) + LID</td><td>8,6 cm x 8,6 cm x 8,6 cm · 350 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>10 OZ BROWN PAPER FOODTRAY</td><td>16,5 cm x 12 cm x 4,2 cm · 290 ML</td><td>1000 pcs</td></tr><tr><td>16 OZ BROWN PAPER FOODTRAY</td><td>20,5 cm x 11,4 cm x 4 cm · 470 ML</td><td>1000 pcs</td></tr><tr><td>18 OZ BROWN PAPER FOODTRAY</td><td>Tanyakan</td><td>1000 pcs</td></tr><tr><td>22 OZ BROWN PAPER FOODTRAY</td><td>23 cm x 16,5 cm x 5,2 cm · 650 ML</td><td>1000 pcs</td></tr><tr><td>66 OZ BROWN PAPER LUNCH BOX</td><td>22 cm x 17,4 cm x 6,4 cm · 1900 ML</td><td>200 pcs</td></tr><tr><td>600 ML BROWN PAPER LUNCH BOX</td><td>12,5 cm x 9,5 cm x 4,9 cm · 600 ML</td><td>100 pcs</td></tr><tr><td>800 ML BROWN PAPER LUNCH BOX</td><td>14,2 cm x 11,1 cm x 4,9 cm · 800 ML</td><td>100 pcs</td></tr><tr><td>1000 ML BROWN PAPER LUNCH BOX</td><td>15,7 cm x 12,5 cm x 4,9 cm · 1000 ML</td><td>100 pcs</td></tr><tr><td>750 ML BROWN KRAFT RECTANGLE CONTAINER + LID</td><td>17 cm x 12,3 cm x 5,5 cm · 750 ML</td><td>300 pcs</td></tr><tr><td>500 ML BROWN KRAFT RECTANGLE CONTAINER + LID</td><td>17,2 cm x 12 cm x 4,2 cm · 500 ML</td><td>300 pcs</td></tr><tr><td>650 ML BROWN KRAFT RECTANGLE CONTAINER + LID</td><td>17 cm x 12,3 cm x 5,5 cm · 650 ML</td><td>300 pcs</td></tr><tr><td>1000 ML BROWN KRAFT RECTANGLE CONTAINER + LID</td><td>17 cm x 12,3 cm x 7,8 cm · 1000 ML</td><td>300 pcs</td></tr><tr><td>8 OZ BROWN PAPER CUP (SOUP) + LID</td><td>8,8 cm x 8,8 cm x 6,2 cm · 240 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>12 OZ BROWN PAPER CUP (SOUP) + LID</td><td>8,6 cm x 8,6 cm x 8,6 cm · 350 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>16 OZ BROWN PAPER CUP (SOUP) + LID</td><td>9,3 cm x 9,3 cm x 9,7 cm · 470 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>26 OZ BROWN PAPER CUP (SOUP) + LID</td><td>11,4 cm x 11,4 cm x 11,8 cm · 760 ML</td><td>200 pcs (dengan lid), 500 pcs (tanpa lid)</td></tr><tr><td>BROWN PAPER LUNCH BOX (WINDOW) L</td><td>20 cm x 12,1 cm x 4,8 cm · 1200 ML</td><td>200 pcs</td></tr><tr><td>BROWN PAPER LUNCH BOX (WINDOW) XL</td><td>20,5 cm x 14,3 cm x 6 cm · 1700 ML</td><td>200 pcs</td></tr><tr><td>BROWN PAPER LUNCH BOX (WINDOW) M</td><td>16 cm x 12,3 cm x 4,9 cm · 860 ML</td><td>200 pcs</td></tr><tr><td>750 ML BROWN PAPER SALAD BOWL + LID</td><td>17 cm x 12,3 cm x 5,5 cm · 750 ML</td><td>300 pcs</td></tr><tr><td>500 ML BROWN PAPER SALAD BOWL + LID</td><td>15 cm x 15 cm x 4,8 cm · 500 ML</td><td>300 pcs</td></tr><tr><td>1100 ML BROWN PAPER SALAD BOWL + LID</td><td>16,5 cm x 16,5 cm x 6,7 cm · 1100 ML</td><td>300 pcs</td></tr><tr><td>1000 ML BROWN PAPER SALAD BOWL + LID</td><td>14,8 cm x 14,8 cm x 7,5 cm · 1000 ML</td><td>300 pcs</td></tr><tr><td>1200 ML BROWN PAPER SALAD BOWL + LID</td><td>17,5 cm x 17,5 cm x 7,8 cm · 1200 ML</td><td>300 pcs</td></tr><tr><td>26 OZ BROWN PAPER NOODLE BOX</td><td>10 cm x 9,4 cm x 10 cm · 760 ML</td><td>500 pcs</td></tr><tr><td>16 OZ BROWN PAPER NOODLE BOX</td><td>8 cm x 7,7 cm x 10 cm · 470 ML</td><td>500 pcs</td></tr><tr><td>BROWN KRAFT RECTANGLE CONTAINER + LID MIKA</td><td>500, 650, 750, 1000 ML</td><td>300 pcs</td></tr><tr><td>BROWN KRAFT RECTANGLE CONTAINER + LID BAGASSE</td><td>500, 650, 750, 1000 ML</td><td>300 pcs</td></tr><tr><td>BROWN PAPER CUP (CHIP) M</td><td>9,4 cm x 7,8 cm x 11,6 cm · 380 ML</td><td>1000 pcs</td></tr><tr><td>BROWN PAPER BOX (BURGER) L</td><td>15 cm x 14 cm x 7,5 cm · 1200 ML</td><td>500 pcs</td></tr><tr><td>250 GR BROWN KRAFT FOOD TRAY</td><td>7,8 cm x 7 cm x 5,5 cm · 260 GR</td><td>2000 pcs</td></tr><tr><td>BROWN KRAFT SANDWICH BOX (SEGITIGA)</td><td>120 x 120 x 65 MM</td><td>2000 pcs</td></tr><tr><td>BROWN KRAFT CUP HOLDER (2 CUPS)</td><td>17,5 cm x 8,2 cm x 22,7 cm</td><td>300 pcs</td></tr><tr><td>BROWN KRAFT CHIP / FRIES BOX</td><td>9 cm x 4 cm x 11 cm</td><td>2000 pcs</td></tr><tr><td>FOOD PAIL M (White)</td><td>10,5 cm x 8,6 cm x 8 cm · 10 OZ</td><td>500 pcs</td></tr><tr><td>FOOD PAIL L (White)</td><td>11 cm x 9,5 cm x 10 cm · 12 OZ</td><td>500 pcs</td></tr><tr><td>BROWN DRINK TRAY (4 CUPS)</td><td>19,8 cm x 17,4 cm x 3,7 cm</td><td>100 pcs</td></tr><tr><td>PAPER BOWL 650 ML (White)</td><td>12,8 cm x 12,8 cm x 6,9 cm · 650 ML</td><td>500 pcs</td></tr><tr><td>PAPER BOWL 800 ML (White)</td><td>13 cm x 13 cm x 8,7 cm · 800 ML</td><td>500 pcs</td></tr><tr><td>PAPER LUNCH BOX WHITE S</td><td>11,9 cm x 11,9 cm x 4,8 cm</td><td>600 pcs</td></tr><tr><td>PAPER LUNCH BOX WHITE M</td><td>18,1 cm x 10,9 cm x 4,8 cm</td><td>600 pcs</td></tr><tr><td>PAPER LUNCH BOX WHITE L</td><td>20 cm x 12,3 cm x 4,8 cm</td><td>600 pcs</td></tr><tr><td>PAPER LUNCH BOX KRAFT S (Brown)</td><td>11,9 cm x 11,9 cm x 4,8 cm</td><td>600 pcs</td></tr><tr><td>PAPER LUNCH BOX KRAFT M (Brown)</td><td>18,1 cm x 10,9 cm x 4,8 cm</td><td>600 pcs</td></tr><tr><td>PAPER LUNCH BOX KRAFT L (Brown)</td><td>20 cm x 12,3 cm x 4,8 cm</td><td>600 pcs</td></tr><tr><td>PAPER BOWL 500 ML (White)</td><td>10,9 cm x 10,9 cm x 7,5 cm · 500 ML</td><td>500 pcs</td></tr><tr><td>PAPER BOWL 360 ML (White)</td><td>10,5 cm x 10,5 cm x 6 cm · 360 ML</td><td>500 pcs</td></tr><tr><td>PAPER BOWL KRAFT 360 ML (Brown)</td><td>10,5 cm x 10,5 cm x 6 cm · 360 ML</td><td>500 pcs</td></tr><tr><td>PAPER BOWL KRAFT 500 ML (Brown)</td><td>10,9 cm x 10,9 cm x 7,5 cm · 500 ML</td><td>500 pcs</td></tr><tr><td>PAPER BOWL KRAFT 650 ML (Brown)</td><td>12,8 cm x 12,8 cm x 6,9 cm · 650 ML</td><td>500 pcs</td></tr><tr><td>PAPER BOWL KRAFT 800 ML (Brown)</td><td>13 cm x 13 cm x 8,7 cm · 800 ML</td><td>500 pcs</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Paper%20Box%2C%20Bowl%20%26%20Cup%20Kertas%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal">
+        <div class="prod-media"><span class="prod-tag">Dessert</span><img src="assets/preorder/jelly.webp" width="700" height="344" alt="Jelly cup" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Jelly Cup</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Cup jelly berbagai bentuk.</p>
+          <details class="po-list"><summary>Lihat 34 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>CH – 20</td><td>Dalam 7,7 cm x 7 cm</td><td>1000 pcs</td></tr><tr><td>CH – 21 ULIR TINGGI</td><td>Dalam 6,4 cm x 7 cm</td><td>1000 pcs</td></tr><tr><td>CH – 24 SQUARE TINGGI</td><td>Dalam 6 cm x 4 cm x 7,5 cm</td><td>1000 pcs</td></tr><tr><td>CH – 25 ULIR BULAT</td><td>Dalam 7,5 cm x 4 cm</td><td>1000 pcs</td></tr><tr><td>CH – 28 LONG WINE</td><td>Dalam 7,5 cm x 12,5 cm</td><td>500 pcs</td></tr><tr><td>CH – 29 SEGITIGA</td><td>Dalam 7,5 cm x 7 cm</td><td>1000 pcs</td></tr><tr><td>CH – 32 LONG SQUARE</td><td>Dalam 9,8 cm x 4,7 cm x 5,5 cm</td><td>1000 pcs</td></tr><tr><td>CH – 35 SABIT</td><td>Dalam 9 cm x 6 cm x 4 cm</td><td>1000 pcs</td></tr><tr><td>CH – 40 BIG SQUARE</td><td>Dalam 7,2 cm x 7,1 cm</td><td>1000 pcs</td></tr><tr><td>CH – 41 SMALL SQUARE</td><td>Dalam 5,2 cm x 6,5 cm</td><td>1000 pcs</td></tr><tr><td>CH – 55 LOVE</td><td>Dalam 8,5 cm x 7,5 cm x 3,5 cm</td><td>1000 pcs</td></tr><tr><td>CH – 5570 LINE SQUARE</td><td>Dalam 5,5 cm x 7 cm</td><td>1000 pcs</td></tr><tr><td>CH – 8843 BULAT</td><td>Dalam 8,8 cm x 4,3 cm</td><td>1000 pcs</td></tr><tr><td>CH 7575</td><td>Dalam 6,5 cm x 6,5 cm x 3,5 cm</td><td>1000 pcs</td></tr><tr><td>CH 8585</td><td>Dalam 8,5 cm x 7 cm x 3,5 cm</td><td>1000 pcs</td></tr><tr><td>CH 0180</td><td>Dalam 5 cm x 7 cm x 7,5 cm</td><td>1000 pcs</td></tr><tr><td>CH 2006 SEGITIGA</td><td>Dalam 11,7 cm x 7,3 cm x 4,8 cm</td><td>500 pcs</td></tr><tr><td>CH-106</td><td>Dalam 5,5 cm x 5,8 cm</td><td>1000 pcs</td></tr><tr><td>CH-2009</td><td>Dalam 5,5 cm x 3,5 cm</td><td>2000 pcs</td></tr><tr><td>CH-2011</td><td>Dalam 5 cm x 4,5 cm</td><td>2000 pcs</td></tr><tr><td>CH-2018 RD PUZ</td><td>Dalam 6,3 cm x 6 cm</td><td>360 pcs</td></tr><tr><td>CH-2022 SQ PUZ</td><td>Dalam 6,3 cm x 6 cm</td><td>384 pcs</td></tr><tr><td>CH-2027 LOVE</td><td>Dalam 3,9 cm x 7,9 cm x 6,5 cm</td><td>1000 pcs</td></tr><tr><td>CH-2037 SEGITIGA KECIL</td><td>Dalam 7,3 cm x 9,2 cm x 5,5 cm</td><td>1000 pcs</td></tr><tr><td>CH-60</td><td>Dalam 7,1 cm x 7 cm</td><td>1000 pcs</td></tr><tr><td>CH-6043</td><td>Dalam 6 cm x 4,3 cm</td><td>2000 pcs</td></tr><tr><td>CH-7063-1 WHITE</td><td>Dalam 7 cm x 6,3 cm</td><td>1000 pcs</td></tr><tr><td>CH-7063-2 BROWN</td><td>Dalam 7 cm x 6,3 cm</td><td>1000 pcs</td></tr><tr><td>CH-7063-6 TRANSPARANT</td><td>Dalam 7 cm x 6,3 cm</td><td>1000 pcs</td></tr><tr><td>JELLY CUP MINI CH-76</td><td>Dalam 6,4 cm x 7 cm</td><td>1000 pcs</td></tr><tr><td>JELLY CUP MINI CH-77</td><td>Dalam 4,3 cm x 8,5 cm x 6,5 cm</td><td>1000 pcs</td></tr><tr><td>JELLY CUP MINI CH-82</td><td>Dalam 3 cm x 7 cm x 4,7 cm</td><td>1000 pcs</td></tr><tr><td>JELLY CUP MINI CH-84</td><td>Dalam 6,5 cm x 5,2 cm</td><td>1000 pcs</td></tr><tr><td>JELLY CUP MINI CH-85</td><td>Dalam 4,2 cm x 4,2 cm</td><td>1000 pcs</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Jelly%20Cup%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d1">
+        <div class="prod-media"><span class="prod-tag">Mika</span><img src="assets/preorder/mika.webp" width="700" height="345" alt="Mika box sushi" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Mika Box</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Mika box sushi dan roast chicken.</p>
+          <details class="po-list"><summary>Lihat 36 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>MIKA BOX SUSHI WL-00 SAKURA</td><td>14 cm x 8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-01 SAKURA</td><td>22,3 cm x 9,3 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-03 SAKURA</td><td>16,4 cm x 11,5 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-05 SAKURA</td><td>18,5 cm x 12,7 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-06 SAKURA</td><td>16,4 cm x 8,8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-07 SAKURA</td><td>21,5 cm x 13,5 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-F1 SAKURA</td><td>25,5 cm x 15 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-00 GOLDEN RED</td><td>14 cm x 8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-01 GOLDEN RED</td><td>22,3 cm x 9,3 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-03 GOLDEN RED</td><td>16,4 cm x 11,5 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-05 GOLDEN RED</td><td>18,5 cm x 12,7 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-06 GOLDEN RED</td><td>16,4 cm x 8,8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-07 GOLDEN RED</td><td>21,5 cm x 13,5 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-F1 GOLDEN RED</td><td>25,5 cm x 15 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-00 GOLDEN BLUE</td><td>14 cm x 8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-01 GOLDEN BLUE</td><td>22,3 cm x 9,3 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-03 GOLDEN BLUE</td><td>16,4 cm x 11,5 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-05 GOLDEN BLUE</td><td>18,5 cm x 12,7 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-07 GOLDEN BLUE</td><td>21,5 cm x 13,5 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-06 GOLDEN BLUE</td><td>16,4 cm x 8,8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-F1 GOLDEN BLUE</td><td>25,5 cm x 15 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-00 WOODEN</td><td>14 cm x 8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-01 WOODEN</td><td>22,3 cm x 9,3 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-03 WOODEN</td><td>16,4 cm x 11,5 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-05 WOODEN</td><td>18,5 cm x 12,7 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-06 WOODEN</td><td>16,4 cm x 8,8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-07 WOODEN</td><td>21,5 cm x 13,5 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-F1 WOODEN</td><td>25,5 cm x 15 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-00 RED GOLD</td><td>14 cm x 8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-01 RED GOLD</td><td>22,3 cm x 9,3 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-05 RED GOLD</td><td>18,5 cm x 12,7 cm x 2 cm</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-03 RED GOLD</td><td>16,4 cm x 11,5 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-07 RED GOLD</td><td>Tanyakan</td><td>400 set</td></tr><tr><td>MIKA BOX SUSHI WL-06 RED GOLD</td><td>16,4 cm x 8,8 cm x 2 cm</td><td>600 set</td></tr><tr><td>MIKA BOX SUSHI WL-F1 RED GOLD</td><td>25,5 cm x 15 cm</td><td>Tanyakan</td></tr><tr><td>MIKA BOX ROAST CHICKEN</td><td>26 cm x 19,5 cm x 11 cm</td><td>200 set</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Mika%20Box%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal d2">
+        <div class="prod-media"><span class="prod-tag">Minuman</span><img src="assets/preorder/papercup.webp" width="701" height="344" alt="Paper cup" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Paper Cup Minuman</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Paper cup, PLA, dan bamboo pulp.</p>
+          <details class="po-list"><summary>Lihat 8 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Paper Cup Motif Kita ID</td><td>6.5 oz, 9 oz</td><td>1000 pcs</td></tr><tr><td>Paper Cup Motif Ajeg Bali</td><td>9 oz</td><td>1000 pcs</td></tr><tr><td>Paper Cup Motif GR (BW / CF / Grey)</td><td>8 oz, 9 oz</td><td>1000 pcs</td></tr><tr><td>Paper Cup Mix Color</td><td>9 oz</td><td>1000 pcs</td></tr><tr><td>PLA Paper Double Wall (hitam/coklat)</td><td>8, 12, 16 oz</td><td>5000 pcs</td></tr><tr><td>PLA Paper Cup Single Wall (hitam/coklat)</td><td>8, 12, 16 oz</td><td>1000 pcs</td></tr><tr><td>Bamboo Pulp Cup (hitam/coklat)</td><td>8, 12, 16, 22 oz</td><td>1000 pcs</td></tr><tr><td>Bamboo Pulp Ice Cream Cup + Lid</td><td>4, 5, 8 oz</td><td>1000 pcs</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Paper%20Cup%20Minuman%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="prod-card po-card reveal">
+        <div class="prod-media"><span class="prod-tag">Lainnya</span><img src="assets/preorder/polynet.webp" width="701" height="521" alt="Polynet" loading="lazy" decoding="async"></div>
+        <div class="prod-body">
+          <h3>Polynet &amp; Sarung Tangan</h3>
+          <p class="po-badge">Preorder 7–14 hari</p>
+          <p class="desc">Polynet roll serta sarung tangan latex, nitrile, dan vinyl.</p>
+          <details class="po-list"><summary>Lihat 5 ukuran</summary><div class="tw"><table><tr><th>Produk</th><th>Ukuran</th><th>Isi per dus</th></tr><tr><td>Polynet Roll Besar (merah, kuning, putih, hijau)</td><td>950 m</td><td>2 roll</td></tr><tr><td>Polynet Roll Kecil (merah, kuning, putih, hijau)</td><td>100 m</td><td>10 roll</td></tr><tr><td>Sarung Tangan Latex (putih)</td><td>S, M, L · 100 pcs per box</td><td>10 box</td></tr><tr><td>Sarung Tangan Nitrile (biru, hitam, putih)</td><td>S, M, L · 100 pcs per box</td><td>10 box</td></tr><tr><td>Sarung Tangan Vinyl (putih, biru)</td><td>S, M, L · 100 pcs per box</td><td>10 box</td></tr></table></div></details>
+          <div class="prod-foot">
+            <a class="prod-link" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20preorder%20Polynet%20%26%20Sarung%20Tangan%20%287-14%20hari%29.%20Ukuran%20dan%20jumlah%20dus%3A%20" target="_blank" rel="noopener">Tanya Harga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
+
     </div>
+    <p class="prod-note">Produk berlabel <b>Preorder 7–14 hari</b> tidak termasuk pengiriman H+1, tetapi tetap <b>free ongkir Jabodetabek</b>.</p>
     <p class="prod-note">Butuh produk lain atau kebutuhan partai besar? <a class="prod-link" style="display:inline-flex" href="https://wa.me/6285121108862?text=Halo%20ROSH%20Plastic%2C%20saya%20ingin%20menanyakan%20produk%20lainnya." target="_blank" rel="noopener">Hubungi tim kami</a></p>
   </div>
 </section>
@@ -485,7 +695,7 @@
           </div>
           <div class="del-feat">
             <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-            <div><h3>Pengiriman H+1</h3><p>Barang dikirim H+1 setelah pembayaran dikonfirmasi untuk wilayah Jabodetabek.</p></div>
+            <div><h3>Pengiriman H+1</h3><p>Barang ready stock dikirim H+1 setelah pembayaran dikonfirmasi untuk wilayah Jabodetabek. Produk preorder membutuhkan 7–14 hari.</p></div>
           </div>
           <div class="del-feat">
             <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div>
@@ -536,7 +746,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q">Berapa lama waktu pengiriman?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></button>
-        <div class="faq-a"><p>Untuk wilayah Jabodetabek, pengiriman dilakukan H+1 setelah pembayaran dikonfirmasi, menggunakan armada internal ROSH Plastic.</p></div>
+        <div class="faq-a"><p>Untuk wilayah Jabodetabek, pengiriman dilakukan H+1 setelah pembayaran dikonfirmasi, menggunakan armada internal ROSH Plastic. Produk berlabel preorder membutuhkan 7–14 hari.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Area mana saja yang dilayani?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></button>
